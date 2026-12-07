@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | MPLADS AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">MPLADS <span>AI</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <section class="login-section">
+
+        <div class="login-container">
+
+            <h2>Welcome Back</h2>
+            <p class="login-subtitle">
+                Login to access the MPLADS AI System
+            </p>
+
+            <form id="loginForm" action="/login" method="POST">
+
+                <label for="role">Login As</label>
+                <select id="role" name="role" required>
+                    <option value="">Select Your Role</option>
+                    <option value="admin">Admin / District Authority</option>
+                    <option value="company">Company / Contractor</option>
+                </select>
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <p class="register-link">
+                New company?
+                <a href="register.html">Register here</a>
+            </p>
+
+            <a href="index.html" class="back-link">
+                Back to Home
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 MPLADS AI System | AI-Assisted Project Monitoring</p>
+    </footer>
+
+</body>
+</html>

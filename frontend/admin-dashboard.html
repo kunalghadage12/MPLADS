@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | MPLADS AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">MPLADS AI</div>
+
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/admin-projects">Projects</a>
+                <a href="/admin-proposals">Proposals</a>
+                <a href="/logout">Logout</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="admin-container">
+
+        <!-- Welcome Section -->
+
+        <section class="admin-welcome">
+            <h1>Admin Dashboard</h1>
+            <p>Manage projects, company registrations and proposal reviews.</p>
+        </section>
+
+        <!-- Statistics -->
+
+        <section class="admin-stats">
+
+            <div class="stat-card">
+                <h3>Pending Registrations</h3>
+                <p id="pendingCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Approved Companies</h3>
+                <p id="approvedCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Rejected Registrations</h3>
+                <p id="rejectedCount">0</p>
+            </div>
+
+        </section>
+
+        <!-- Project Management Section -->
+
+        <section class="manage-projects-section">
+
+            <div class="manage-projects-content">
+
+                <div>
+                    <h2>Project Management</h2>
+
+                    <p>
+                        Create new development projects and manage
+                        published project opportunities.
+                    </p>
+                </div>
+
+                <a href="/admin-projects" class="manage-projects-btn">
+                    Manage Projects →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Proposal Review Section -->
+
+        <section class="manage-projects-section">
+
+            <div class="manage-projects-content">
+
+                <div>
+                    <h2>Proposal Review</h2>
+
+                    <p>
+                        View proposals submitted by companies,
+                        compare their offers and review them
+                        with AI-generated risk analysis.
+                    </p>
+                </div>
+
+                <a href="/admin-proposals" class="manage-projects-btn">
+                    Review Proposals →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Company Registration Section -->
+
+        <section class="registration-section">
+
+            <h2>Company Registration Requests</h2>
+
+            <p class="section-description">
+                Review companies requesting access to the MPLADS AI portal.
+            </p>
+
+            <div id="registrationList">
+
+                <div class="loading-message">
+                    Loading company registrations...
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

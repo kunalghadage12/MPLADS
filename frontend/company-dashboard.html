@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Company Dashboard | MPLADS AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/company-dashboard.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">MPLADS AI</div>
+
+            <div class="nav-links">
+                <a href="/company-dashboard">Dashboard</a>
+                <a href="/logout">Logout</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main class="company-container">
+
+        <!-- Welcome Section -->
+
+        <section class="company-welcome">
+
+            <h1>Company Dashboard</h1>
+
+            <p id="welcomeMessage">
+                Welcome to your company portal.
+            </p>
+
+        </section>
+
+
+        <!-- Dashboard Statistics -->
+
+        <section class="company-stats">
+
+            <div class="company-stat-card">
+                <h3>Available Projects</h3>
+                <p id="availableProjects">0</p>
+            </div>
+
+            <div class="company-stat-card">
+                <h3>Submitted Proposals</h3>
+                <p id="submittedProposals">0</p>
+            </div>
+
+            <div class="company-stat-card">
+                <h3>Approved Proposals</h3>
+                <p id="selectedProposals">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Quick Actions -->
+
+        <section class="company-actions">
+
+            <h2>Quick Actions</h2>
+
+            <div class="action-grid">
+
+                <div class="action-card">
+
+                    <h3>Available Projects</h3>
+
+                    <p>
+                        Explore development projects and review
+                        their requirements.
+                    </p>
+
+                    <a href="#available-projects" class="action-link">
+                        View Projects
+                    </a>
+
+                </div>
+
+
+                <div class="action-card">
+
+                    <h3>Submit Proposal</h3>
+
+                    <p>
+                        Submit your company proposal for an
+                        available MPLADS project.
+                    </p>
+
+                    <a href="#available-projects" class="action-link">
+                        Explore Projects
+                    </a>
+
+                </div>
+
+
+                <div class="action-card">
+
+                    <h3>My Proposals</h3>
+
+                    <p>
+                        Track your submitted proposals and
+                        their current status.
+                    </p>
+
+                    <a href="#my-proposals" class="action-link">
+                        View My Proposals
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Available Projects -->
+
+        <section class="available-projects-section" id="available-projects">
+
+            <div class="projects-heading">
+
+                <div>
+                    <h2>Available Projects</h2>
+
+                    <p>
+                        Explore development projects published
+                        by the district authority.
+                    </p>
+                </div>
+
+                <span id="projectCount">Loading...</span>
+
+            </div>
+
+
+            <div id="availableProjectsList" class="available-projects-list">
+
+                <p class="loading-message">
+                    Loading available projects...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- My Proposals -->
+
+        <section class="available-projects-section" id="my-proposals">
+
+            <div class="projects-heading">
+
+                <div>
+                    <h2>My Proposals</h2>
+
+                    <p>
+                        Track the proposals submitted by your company
+                        and check their current status.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div id="myProposalsList" class="available-projects-list">
+
+                <p class="loading-message">
+                    Loading your proposals...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/company-dashboard.js"></script>
+
+</body>
+</html>

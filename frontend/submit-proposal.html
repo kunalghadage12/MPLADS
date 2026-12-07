@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Submit Proposal | MPLADS AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/submit-proposal.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">MPLADS AI</div>
+
+            <div class="nav-links">
+                <a href="/company-dashboard">Dashboard</a>
+                <a href="/logout">Logout</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="proposal-container">
+
+        <div class="proposal-heading">
+            <h1>Submit Project Proposal</h1>
+
+            <p>
+                Enter your company's proposal details for the selected project.
+                Make sure all information is accurate before submitting.
+            </p>
+        </div>
+
+        <section class="selected-project">
+            <h2>Selected Project</h2>
+
+            <div id="projectDetails">
+                <p>Loading project details...</p>
+            </div>
+        </section>
+
+        <section class="proposal-form-section">
+
+            <h2>Proposal Information</h2>
+
+            <form id="proposalForm">
+
+                <div class="form-group">
+                    <label for="quotedCost">Quoted Cost (₹)</label>
+
+                    <input
+                        type="number"
+                        id="quotedCost"
+                        name="quotedCost"
+                        min="1"
+                        step="0.01"
+                        placeholder="Enter your proposed cost"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="duration">
+                        Proposed Completion Duration (Days)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="duration"
+                        name="duration"
+                        min="1"
+                        placeholder="Enter completion duration"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="technicalApproach">
+                        Technical Approach
+                    </label>
+
+                    <textarea
+                        id="technicalApproach"
+                        name="technicalApproach"
+                        rows="5"
+                        placeholder="Explain how your company will complete this project."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="specifications">
+                        Technical Specifications
+                    </label>
+
+                    <textarea
+                        id="specifications"
+                        name="specifications"
+                        rows="4"
+                        placeholder="Describe the materials, equipment, quality standards and specifications you will follow."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="mandatoryCompliance">
+                        Do you meet the mandatory project requirements?
+                    </label>
+
+                    <select
+                        id="mandatoryCompliance"
+                        name="mandatoryCompliance"
+                        required
+                    >
+                        <option value="">Select an option</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">
+                        Relevant Company Experience
+                    </label>
+
+                    <textarea
+                        id="experience"
+                        name="experience"
+                        rows="4"
+                        placeholder="Describe your company's relevant experience."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="additionalDetails">
+                        Additional Details (Optional)
+                    </label>
+
+                    <textarea
+                        id="additionalDetails"
+                        name="additionalDetails"
+                        rows="3"
+                        placeholder="Enter any additional information."
+                    ></textarea>
+                </div>
+
+                <div class="form-actions">
+
+                    <a href="/company-dashboard" class="cancel-btn">
+                        Cancel
+                    </a>
+
+                    <button type="submit" class="submit-btn">
+                        Submit Proposal
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="js/submit-proposal.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1001 @@
+proposal_id,project_id,project_category,company_name,quoted_cost_inr,duration_days,technical_score_0_100,specifications,mandatory_compliance,district,submission_year,synthetic_anomaly_label,data_origin
+BID0001,PRJ001,Drainage,GreenField Engineering,2135000,148,76,Village drainage channel and culvert improvements,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0002,PRJ001,Drainage,Evergreen Engineering Services,2743000,127,73,Village drainage channel and culvert improvements,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0003,PRJ001,Drainage,Pioneer Civil Ltd,2568000,123,72,Village drainage channel and culvert improvements,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0004,PRJ001,Drainage,Shakti Projects Pvt Ltd,2582000,119,70,Village drainage channel and culvert improvements,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0005,PRJ001,Drainage,Sahyadri Contractors Pvt Ltd,1960000,143,79,Village drainage channel and culvert improvements,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0006,PRJ002,Water Supply,RuralReach Projects Ltd,3510000,44,83,Water distribution pipeline and public standposts,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0007,PRJ002,Water Supply,Nirman Associates,3738000,42,76,Water distribution pipeline and public standposts,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0008,PRJ002,Water Supply,ClearWater Systems Services,3836000,38,81,Water distribution pipeline and public standposts,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0009,PRJ002,Water Supply,Sunrise Contractors Ltd,3285000,51,68,Water distribution pipeline and public standposts,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0010,PRJ002,Water Supply,Sunrise Contractors Pvt Ltd,2839000,38,76,Water distribution pipeline and public standposts,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0011,PRJ003,Health Centre Renovation,Shakti Projects Pvt Ltd,2110000,138,64,Primary health centre repair and sanitation upgrade,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0012,PRJ003,Health Centre Renovation,Sahyadri Contractors Ltd,2610000,168,59,Primary health centre repair and sanitation upgrade,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0013,PRJ003,Health Centre Renovation,Sunrise Contractors Ltd,2494000,119,69,Primary health centre repair and sanitation upgrade,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0014,PRJ003,Health Centre Renovation,UrbanEdge Contractors Pvt Ltd,2748000,142,83,Primary health centre repair and sanitation upgrade,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0015,PRJ003,Health Centre Renovation,UrbanEdge Contractors,887000,162,58,Primary health centre repair and sanitation upgrade,True,Nashik,2025,1,SYNTHETIC_DEMO
+BID0016,PRJ004,Street Lighting,PublicWorks Solutions,1099000,72,69,Replacement of streetlight fixtures and wiring,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0017,PRJ004,Street Lighting,AquaLine Works Ltd,1252000,67,87,Replacement of streetlight fixtures and wiring,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0018,PRJ004,Street Lighting,Shakti Projects Services,1275000,71,71,Replacement of streetlight fixtures and wiring,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0019,PRJ004,Street Lighting,PublicWorks Solutions Services,1174000,65,79,Replacement of streetlight fixtures and wiring,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0020,PRJ004,Street Lighting,MetroBuild Services Ltd,1183000,71,96,Replacement of streetlight fixtures and wiring,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0021,PRJ005,Water Supply,BlueRiver Projects Ltd,2570000,122,73,"Borewell, pump installation and water storage system",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0022,PRJ005,Water Supply,Unity Infrastructure Pvt Ltd,3028000,101,53,"Borewell, pump installation and water storage system",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0023,PRJ005,Water Supply,Nirman Associates Services,2955000,98,60,"Borewell, pump installation and water storage system",True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0024,PRJ005,Water Supply,MetroBuild Services Ltd,2654000,106,84,"Borewell, pump installation and water storage system",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0025,PRJ005,Water Supply,Western Infra Ltd,2909000,111,67,"Borewell, pump installation and water storage system",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0026,PRJ006,Drainage,UrbanEdge Contractors Ltd,3248000,61,87,Covered stormwater drain with concrete lining,False,Thane,2026,0,SYNTHETIC_DEMO
+BID0027,PRJ006,Drainage,Shakti Projects,3266000,71,82,Covered stormwater drain with concrete lining,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0028,PRJ006,Drainage,SilverOak Infrastructure Ltd,3936000,76,78,Covered stormwater drain with concrete lining,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0029,PRJ006,Drainage,CivicBuild Pvt Ltd,2990000,67,84,Covered stormwater drain with concrete lining,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0030,PRJ006,Drainage,ClearWater Systems Services,2852000,75,71,Covered stormwater drain with concrete lining,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0031,PRJ007,Water Supply,MetroBuild Services Ltd,3232000,104,88,Water distribution pipeline and public standposts,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0032,PRJ007,Water Supply,ClearWater Systems,3197000,90,70,Water distribution pipeline and public standposts,False,Nashik,2025,0,SYNTHETIC_DEMO
+BID0033,PRJ007,Water Supply,Western Infra Services,3717000,106,89,Water distribution pipeline and public standposts,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0034,PRJ007,Water Supply,MetroBuild Services Ltd,3734000,76,78,Water distribution pipeline and public standposts,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0035,PRJ007,Water Supply,UrbanEdge Contractors Ltd,2970000,89,77,Water distribution pipeline and public standposts,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0036,PRJ008,Street Lighting,Aarav Infra Ltd,1009000,42,75,Solar street lighting for public roads,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0037,PRJ008,Street Lighting,UrbanEdge Contractors Ltd,952000,33,99,Solar street lighting for public roads,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0038,PRJ008,Street Lighting,Nirman Associates Services,937000,39,83,Solar street lighting for public roads,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0039,PRJ008,Street Lighting,SilverOak Infrastructure,973000,40,68,Solar street lighting for public roads,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0040,PRJ008,Street Lighting,Sunrise Contractors Pvt Ltd,972000,48,89,Solar street lighting for public roads,False,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0041,PRJ009,Water Supply,PublicWorks Solutions Pvt Ltd,2820000,102,75,Water distribution pipeline and public standposts,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0042,PRJ009,Water Supply,SilverOak Infrastructure,3002000,131,81,Water distribution pipeline and public standposts,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0043,PRJ009,Water Supply,Pioneer Civil Services,2585000,99,86,Water distribution pipeline and public standposts,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0044,PRJ009,Water Supply,Omkar Construction Ltd,2587000,111,52,Water distribution pipeline and public standposts,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0045,PRJ009,Water Supply,Nirman Associates Services,2694000,108,88,Water distribution pipeline and public standposts,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0046,PRJ010,Water Supply,Evergreen Engineering Pvt Ltd,2560000,138,60,Water distribution pipeline and public standposts,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0047,PRJ010,Water Supply,Sahyadri Contractors Ltd,2738000,138,49,Water distribution pipeline and public standposts,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0048,PRJ010,Water Supply,BrightPath Engineering Ltd,2797000,139,82,Water distribution pipeline and public standposts,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0049,PRJ010,Water Supply,CivicBuild Ltd,3386000,162,73,Water distribution pipeline and public standposts,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0050,PRJ010,Water Supply,AquaLine Works Ltd,2471000,187,76,Water distribution pipeline and public standposts,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0051,PRJ011,Drainage,Nirman Associates Pvt Ltd,1672000,67,74,Covered stormwater drain with concrete lining,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0052,PRJ011,Drainage,AquaLine Works Pvt Ltd,1861000,81,64,Covered stormwater drain with concrete lining,False,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0053,PRJ011,Drainage,BlueRiver Projects Pvt Ltd,2109000,42,55,Covered stormwater drain with concrete lining,False,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0054,PRJ011,Drainage,PublicWorks Solutions Services,1580000,53,78,Covered stormwater drain with concrete lining,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0055,PRJ011,Drainage,MetroBuild Services Ltd,1888000,60,74,Covered stormwater drain with concrete lining,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0056,PRJ012,Street Lighting,SilverOak Infrastructure,895000,28,93,Replacement of streetlight fixtures and wiring,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0057,PRJ012,Street Lighting,CivicBuild Services,933000,40,83,Replacement of streetlight fixtures and wiring,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0058,PRJ012,Street Lighting,CivicBuild,741000,31,80,Replacement of streetlight fixtures and wiring,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0059,PRJ012,Street Lighting,Shakti Projects Services,732000,37,73,Replacement of streetlight fixtures and wiring,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0060,PRJ012,Street Lighting,Sunrise Contractors Services,811000,37,80,Replacement of streetlight fixtures and wiring,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0061,PRJ013,Water Supply,Evergreen Engineering Pvt Ltd,4111000,111,69,Water distribution pipeline and public standposts,False,Thane,2025,0,SYNTHETIC_DEMO
+BID0062,PRJ013,Water Supply,UrbanEdge Contractors Pvt Ltd,3122000,101,93,Water distribution pipeline and public standposts,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0063,PRJ013,Water Supply,PublicWorks Solutions Ltd,3005000,114,89,Water distribution pipeline and public standposts,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0064,PRJ013,Water Supply,Sunrise Contractors Services,2809000,138,61,Water distribution pipeline and public standposts,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0065,PRJ013,Water Supply,BrightPath Engineering Pvt Ltd,3958000,93,58,Water distribution pipeline and public standposts,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0066,PRJ014,Community Hall,AquaLine Works Ltd,4459000,71,79,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0067,PRJ014,Community Hall,Omkar Construction Ltd,4723000,87,77,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0068,PRJ014,Community Hall,Evergreen Engineering,4822000,73,75,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0069,PRJ014,Community Hall,Nirman Associates Pvt Ltd,4904000,61,62,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0070,PRJ014,Community Hall,Omkar Construction Ltd,5131000,78,74,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0071,PRJ015,Health Centre Renovation,GreenField Engineering Pvt Ltd,3681000,163,59,"Public health centre roof, flooring and access improvements",True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0072,PRJ015,Health Centre Renovation,ClearWater Systems Services,4549000,200,83,"Public health centre roof, flooring and access improvements",True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0073,PRJ015,Health Centre Renovation,CivicBuild Pvt Ltd,4067000,172,92,"Public health centre roof, flooring and access improvements",True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0074,PRJ015,Health Centre Renovation,ClearWater Systems Services,5029000,142,81,"Public health centre roof, flooring and access improvements",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0075,PRJ015,Health Centre Renovation,Prime Works Services,4214000,177,79,"Public health centre roof, flooring and access improvements",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0076,PRJ016,School Renovation,Omkar Construction Ltd,998000,39,68,School toilet block renovation and water connection,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0077,PRJ016,School Renovation,SilverOak Infrastructure Pvt Ltd,1377000,59,69,School toilet block renovation and water connection,True,Jalgaon,2023,1,SYNTHETIC_DEMO
+BID0078,PRJ016,School Renovation,RuralReach Projects,1140000,32,62,School toilet block renovation and water connection,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0079,PRJ016,School Renovation,CivicBuild Ltd,1204000,42,66,School toilet block renovation and water connection,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0080,PRJ016,School Renovation,Sahyadri Contractors Services,1740000,39,77,School toilet block renovation and water connection,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0081,PRJ017,School Renovation,RuralReach Projects Pvt Ltd,2269000,95,75,School toilet block renovation and water connection,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0082,PRJ017,School Renovation,RuralReach Projects Services,1973000,93,85,School toilet block renovation and water connection,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0083,PRJ017,School Renovation,Aarav Infra,2044000,120,77,School toilet block renovation and water connection,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0084,PRJ017,School Renovation,RuralReach Projects Services,2048000,144,75,School toilet block renovation and water connection,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0085,PRJ017,School Renovation,RuralReach Projects Services,2048000,144,75,School toilet block renovation and water connection,True,Nashik,2023,1,SYNTHETIC_DEMO
+BID0086,PRJ018,Road Construction,Unity Infrastructure Pvt Ltd,5515000,148,60,"BT road resurfacing, standard width and drainage provisions",True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0087,PRJ018,Road Construction,Nirman Associates,4793000,239,75,"BT road resurfacing, standard width and drainage provisions",True,Solapur,2024,1,SYNTHETIC_DEMO
+BID0088,PRJ018,Road Construction,RuralReach Projects Pvt Ltd,5565000,140,62,"BT road resurfacing, standard width and drainage provisions",True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0089,PRJ018,Road Construction,ClearWater Systems Ltd,5427000,148,81,"BT road resurfacing, standard width and drainage provisions",True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0090,PRJ018,Road Construction,UrbanEdge Contractors Ltd,5829000,151,80,"BT road resurfacing, standard width and drainage provisions",True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0091,PRJ019,School Renovation,RuralReach Projects Pvt Ltd,1314000,64,84,"Classroom repair, painting, flooring and sanitation",True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0092,PRJ019,School Renovation,CivicBuild Ltd,1602000,68,73,"Classroom repair, painting, flooring and sanitation",True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0093,PRJ019,School Renovation,Evergreen Engineering Services,1775000,64,71,"Classroom repair, painting, flooring and sanitation",True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0094,PRJ019,School Renovation,JanSeva Projects Services,1733000,54,81,"Classroom repair, painting, flooring and sanitation",True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0095,PRJ019,School Renovation,Omkar Construction,1398000,74,73,"Classroom repair, painting, flooring and sanitation",True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0096,PRJ020,School Renovation,MetroBuild Services,1678000,72,77,"Classroom repair, painting, flooring and sanitation",True,Satara,2023,0,SYNTHETIC_DEMO
+BID0097,PRJ020,School Renovation,RuralReach Projects Pvt Ltd,1841000,50,78,"Classroom repair, painting, flooring and sanitation",False,Satara,2023,0,SYNTHETIC_DEMO
+BID0098,PRJ020,School Renovation,Prime Works Pvt Ltd,1815000,62,86,"Classroom repair, painting, flooring and sanitation",True,Satara,2024,0,SYNTHETIC_DEMO
+BID0099,PRJ020,School Renovation,Western Infra Pvt Ltd,1559000,72,98,"Classroom repair, painting, flooring and sanitation",True,Satara,2023,0,SYNTHETIC_DEMO
+BID0100,PRJ020,School Renovation,GreenField Engineering Pvt Ltd,1588000,58,90,"Classroom repair, painting, flooring and sanitation",True,Satara,2026,0,SYNTHETIC_DEMO
+BID0101,PRJ021,Water Supply,BrightPath Engineering Pvt Ltd,2494000,147,72,Community water pipeline with storage tank and valves,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0102,PRJ021,Water Supply,Omkar Construction Ltd,2515000,118,65,Community water pipeline with storage tank and valves,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0103,PRJ021,Water Supply,Omkar Construction,2172000,115,65,Community water pipeline with storage tank and valves,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0104,PRJ021,Water Supply,GreenField Engineering Ltd,2966000,59,67,Community water pipeline with storage tank and valves,True,Jalgaon,2024,1,SYNTHETIC_DEMO
+BID0105,PRJ021,Water Supply,Aarav Infra Ltd,3460000,124,87,Community water pipeline with storage tank and valves,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0106,PRJ022,Community Hall,Unity Infrastructure Services,4424000,115,70,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0107,PRJ022,Community Hall,Reliable Civil Works Services,3497000,116,69,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0108,PRJ022,Community Hall,Omkar Construction Pvt Ltd,4246000,146,70,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0109,PRJ022,Community Hall,SilverOak Infrastructure Services,3411000,132,70,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0110,PRJ022,Community Hall,ClearWater Systems,4016000,128,60,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0111,PRJ023,Health Centre Renovation,AquaLine Works Pvt Ltd,3176000,114,72,Primary health centre repair and sanitation upgrade,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0112,PRJ023,Health Centre Renovation,ClearWater Systems Services,3724000,119,86,Primary health centre repair and sanitation upgrade,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0113,PRJ023,Health Centre Renovation,Pioneer Civil Services,3172000,113,58,Primary health centre repair and sanitation upgrade,False,Pune,2026,0,SYNTHETIC_DEMO
+BID0114,PRJ023,Health Centre Renovation,Aarav Infra,3015000,123,66,Primary health centre repair and sanitation upgrade,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0115,PRJ023,Health Centre Renovation,Aarav Infra Services,3176000,111,82,Primary health centre repair and sanitation upgrade,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0116,PRJ024,Road Construction,GreenField Engineering Ltd,3053000,78,87,"BT road resurfacing, standard width and drainage provisions",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0117,PRJ024,Road Construction,Prime Works Ltd,4416000,73,71,"BT road resurfacing, standard width and drainage provisions",True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0118,PRJ024,Road Construction,Evergreen Engineering Pvt Ltd,3853000,85,94,"BT road resurfacing, standard width and drainage provisions",True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0119,PRJ024,Road Construction,AquaLine Works,3678000,75,81,"BT road resurfacing, standard width and drainage provisions",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0120,PRJ024,Road Construction,CivicBuild,3877000,86,81,"BT road resurfacing, standard width and drainage provisions",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0121,PRJ025,Street Lighting,ClearWater Systems,1224000,66,69,LED streetlights with poles and electrical installation,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0122,PRJ025,Street Lighting,Reliable Civil Works,1160000,53,67,LED streetlights with poles and electrical installation,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0123,PRJ025,Street Lighting,RuralReach Projects,1018000,59,80,LED streetlights with poles and electrical installation,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0124,PRJ025,Street Lighting,GreenField Engineering Pvt Ltd,1150000,54,76,LED streetlights with poles and electrical installation,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0125,PRJ025,Street Lighting,Prime Works Ltd,1201000,45,76,LED streetlights with poles and electrical installation,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0126,PRJ026,Street Lighting,JanSeva Projects Pvt Ltd,848000,44,97,Solar street lighting for public roads,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0127,PRJ026,Street Lighting,ClearWater Systems Ltd,811000,42,78,Solar street lighting for public roads,False,Wardha,2023,0,SYNTHETIC_DEMO
+BID0128,PRJ026,Street Lighting,MetroBuild Services Services,985000,40,78,Solar street lighting for public roads,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0129,PRJ026,Street Lighting,Omkar Construction Services,896000,41,71,Solar street lighting for public roads,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0130,PRJ026,Street Lighting,PublicWorks Solutions Pvt Ltd,857000,46,65,Solar street lighting for public roads,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0131,PRJ027,Health Centre Renovation,Evergreen Engineering,1954000,108,71,Primary health centre repair and sanitation upgrade,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0132,PRJ027,Health Centre Renovation,SilverOak Infrastructure Services,2474000,101,70,Primary health centre repair and sanitation upgrade,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0133,PRJ027,Health Centre Renovation,Shakti Projects Services,2405000,73,83,Primary health centre repair and sanitation upgrade,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0134,PRJ027,Health Centre Renovation,Prime Works Pvt Ltd,2730000,77,71,Primary health centre repair and sanitation upgrade,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0135,PRJ027,Health Centre Renovation,BlueRiver Projects,2110000,94,82,Primary health centre repair and sanitation upgrade,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0136,PRJ028,Health Centre Renovation,PublicWorks Solutions Services,3048000,62,70,Clinic room renovation with electrical and plumbing work,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0137,PRJ028,Health Centre Renovation,UrbanEdge Contractors Pvt Ltd,2362000,67,82,Clinic room renovation with electrical and plumbing work,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0138,PRJ028,Health Centre Renovation,Shakti Projects Ltd,2719000,74,65,Clinic room renovation with electrical and plumbing work,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0139,PRJ028,Health Centre Renovation,Reliable Civil Works Services,2288000,55,75,Clinic room renovation with electrical and plumbing work,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0140,PRJ028,Health Centre Renovation,Reliable Civil Works Pvt Ltd,2823000,59,79,Clinic room renovation with electrical and plumbing work,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0141,PRJ029,School Renovation,Aarav Infra Services,1550000,45,85,School building roof repair and classroom improvements,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0142,PRJ029,School Renovation,Omkar Construction Ltd,1480000,49,75,School building roof repair and classroom improvements,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0143,PRJ029,School Renovation,Shakti Projects Ltd,1583000,45,83,School building roof repair and classroom improvements,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0144,PRJ029,School Renovation,MetroBuild Services Pvt Ltd,1660000,49,82,School building roof repair and classroom improvements,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0145,PRJ029,School Renovation,SilverOak Infrastructure Services,1378000,48,88,School building roof repair and classroom improvements,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0146,PRJ030,School Renovation,BlueRiver Projects Pvt Ltd,1942000,73,94,School building roof repair and classroom improvements,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0147,PRJ030,School Renovation,SilverOak Infrastructure Services,1834000,66,77,School building roof repair and classroom improvements,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0148,PRJ030,School Renovation,Evergreen Engineering,1704000,88,69,School building roof repair and classroom improvements,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0149,PRJ030,School Renovation,Pioneer Civil Services,1752000,61,71,School building roof repair and classroom improvements,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0150,PRJ030,School Renovation,Pioneer Civil Pvt Ltd,1351000,64,83,School building roof repair and classroom improvements,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0151,PRJ031,School Renovation,BrightPath Engineering Services,2169000,96,75,School toilet block renovation and water connection,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0152,PRJ031,School Renovation,Evergreen Engineering,1953000,88,71,School toilet block renovation and water connection,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0153,PRJ031,School Renovation,Maharashtra BuildCo,2635000,90,81,School toilet block renovation and water connection,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0154,PRJ031,School Renovation,JanSeva Projects Ltd,2493000,81,76,School toilet block renovation and water connection,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0155,PRJ031,School Renovation,BlueRiver Projects Ltd,2022000,90,74,School toilet block renovation and water connection,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0156,PRJ032,School Renovation,JanSeva Projects Pvt Ltd,505000,97,82,School building roof repair and classroom improvements,True,Amravati,2025,1,SYNTHETIC_DEMO
+BID0157,PRJ032,School Renovation,PublicWorks Solutions,1356000,85,89,School building roof repair and classroom improvements,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0158,PRJ032,School Renovation,Sahyadri Contractors Ltd,1594000,80,69,School building roof repair and classroom improvements,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0159,PRJ032,School Renovation,Sahyadri Contractors Services,1558000,83,84,School building roof repair and classroom improvements,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0160,PRJ032,School Renovation,MetroBuild Services,1548000,90,70,School building roof repair and classroom improvements,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0161,PRJ033,Road Construction,Pioneer Civil Pvt Ltd,3511000,158,74,"BT road resurfacing, standard width and drainage provisions",True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0162,PRJ033,Road Construction,RuralReach Projects Pvt Ltd,3970000,148,97,"BT road resurfacing, standard width and drainage provisions",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0163,PRJ033,Road Construction,Unity Infrastructure Services,3326000,145,65,"BT road resurfacing, standard width and drainage provisions",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0164,PRJ033,Road Construction,BrightPath Engineering,3265000,152,87,"BT road resurfacing, standard width and drainage provisions",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0165,PRJ033,Road Construction,UrbanEdge Contractors Services,4598000,140,66,"BT road resurfacing, standard width and drainage provisions",True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0166,PRJ034,Community Hall,Maharashtra BuildCo Ltd,5254000,101,77,Renovation of existing community hall and roof repair,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0167,PRJ034,Community Hall,Pioneer Civil Services,5179000,88,73,Renovation of existing community hall and roof repair,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0168,PRJ034,Community Hall,Nirman Associates Services,3961000,105,82,Renovation of existing community hall and roof repair,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0169,PRJ034,Community Hall,Nirman Associates Pvt Ltd,4594000,120,63,Renovation of existing community hall and roof repair,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0170,PRJ034,Community Hall,Nirman Associates Pvt Ltd,4594000,120,63,Renovation of existing community hall and roof repair,True,Nashik,2024,1,SYNTHETIC_DEMO
+BID0171,PRJ035,Community Hall,Evergreen Engineering Pvt Ltd,3545000,146,59,Multipurpose public hall with basic sanitation facilities,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0172,PRJ035,Community Hall,UrbanEdge Contractors Services,3361000,132,77,Multipurpose public hall with basic sanitation facilities,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0173,PRJ035,Community Hall,RuralReach Projects Pvt Ltd,3797000,102,89,Multipurpose public hall with basic sanitation facilities,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0174,PRJ035,Community Hall,Omkar Construction,3893000,126,69,Multipurpose public hall with basic sanitation facilities,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0175,PRJ035,Community Hall,Sunrise Contractors Pvt Ltd,3715000,116,59,Multipurpose public hall with basic sanitation facilities,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0176,PRJ036,School Renovation,Omkar Construction Services,2271000,90,47,School toilet block renovation and water connection,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0177,PRJ036,School Renovation,Shakti Projects,2572000,65,72,School toilet block renovation and water connection,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0178,PRJ036,School Renovation,JanSeva Projects Services,2002000,70,87,School toilet block renovation and water connection,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0179,PRJ036,School Renovation,RuralReach Projects,2166000,86,75,School toilet block renovation and water connection,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0180,PRJ036,School Renovation,RuralReach Projects,2403000,83,63,School toilet block renovation and water connection,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0181,PRJ037,School Renovation,Shakti Projects,1630000,129,82,"Classroom repair, painting, flooring and sanitation",True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0182,PRJ037,School Renovation,Omkar Construction,1421000,101,81,"Classroom repair, painting, flooring and sanitation",True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0183,PRJ037,School Renovation,Evergreen Engineering Services,1835000,129,88,"Classroom repair, painting, flooring and sanitation",True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0184,PRJ037,School Renovation,GreenField Engineering,1662000,117,88,"Classroom repair, painting, flooring and sanitation",True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0185,PRJ037,School Renovation,MetroBuild Services Ltd,1622000,118,72,"Classroom repair, painting, flooring and sanitation",True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0186,PRJ038,Water Supply,AquaLine Works Pvt Ltd,1988000,56,76,Water distribution pipeline and public standposts,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0187,PRJ038,Water Supply,Evergreen Engineering Ltd,2287000,51,76,Water distribution pipeline and public standposts,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0188,PRJ038,Water Supply,Western Infra Pvt Ltd,1651000,57,79,Water distribution pipeline and public standposts,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0189,PRJ038,Water Supply,BrightPath Engineering Services,2349000,33,96,Water distribution pipeline and public standposts,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0190,PRJ038,Water Supply,BrightPath Engineering Ltd,2084000,58,65,Water distribution pipeline and public standposts,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0191,PRJ039,School Renovation,JanSeva Projects,1571000,95,86,"Classroom repair, painting, flooring and sanitation",True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0192,PRJ039,School Renovation,Prime Works Services,1497000,110,66,"Classroom repair, painting, flooring and sanitation",True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0193,PRJ039,School Renovation,Western Infra Ltd,1520000,129,85,"Classroom repair, painting, flooring and sanitation",True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0194,PRJ039,School Renovation,UrbanEdge Contractors Services,1577000,98,76,"Classroom repair, painting, flooring and sanitation",True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0195,PRJ039,School Renovation,CivicBuild,1558000,109,65,"Classroom repair, painting, flooring and sanitation",True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0196,PRJ040,Road Construction,Aarav Infra Services,5484000,138,64,Internal cement concrete road with side drains,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0197,PRJ040,Road Construction,AquaLine Works Ltd,5278000,105,75,Internal cement concrete road with side drains,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0198,PRJ040,Road Construction,Prime Works Ltd,5293000,120,80,Internal cement concrete road with side drains,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0199,PRJ040,Road Construction,CivicBuild Services,6015000,122,73,Internal cement concrete road with side drains,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0200,PRJ040,Road Construction,PublicWorks Solutions,10734000,132,63,Internal cement concrete road with side drains,True,Nagpur,2023,1,SYNTHETIC_DEMO
+BID0201,PRJ041,Water Supply,Pioneer Civil Services,3714000,78,88,"Borewell, pump installation and water storage system",False,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0202,PRJ041,Water Supply,PublicWorks Solutions Pvt Ltd,3342000,74,65,"Borewell, pump installation and water storage system",True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0203,PRJ041,Water Supply,SilverOak Infrastructure,2957000,58,67,"Borewell, pump installation and water storage system",True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0204,PRJ041,Water Supply,Sunrise Contractors Services,4029000,59,72,"Borewell, pump installation and water storage system",True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0205,PRJ041,Water Supply,AquaLine Works Pvt Ltd,2952000,67,77,"Borewell, pump installation and water storage system",True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0206,PRJ042,School Renovation,SilverOak Infrastructure Pvt Ltd,1896000,52,98,School toilet block renovation and water connection,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0207,PRJ042,School Renovation,GreenField Engineering,2276000,54,51,School toilet block renovation and water connection,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0208,PRJ042,School Renovation,UrbanEdge Contractors Services,2571000,47,59,School toilet block renovation and water connection,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0209,PRJ042,School Renovation,Unity Infrastructure Ltd,2285000,73,89,School toilet block renovation and water connection,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0210,PRJ042,School Renovation,JanSeva Projects,2181000,61,84,School toilet block renovation and water connection,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0211,PRJ043,Water Supply,GreenField Engineering Services,3599000,57,74,"Borewell, pump installation and water storage system",True,Wardha,2026,1,SYNTHETIC_DEMO
+BID0212,PRJ043,Water Supply,BrightPath Engineering,3927000,121,66,"Borewell, pump installation and water storage system",True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0213,PRJ043,Water Supply,ClearWater Systems,3347000,107,85,"Borewell, pump installation and water storage system",True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0214,PRJ043,Water Supply,BrightPath Engineering Services,3450000,94,79,"Borewell, pump installation and water storage system",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0215,PRJ043,Water Supply,JanSeva Projects,4318000,133,69,"Borewell, pump installation and water storage system",False,Wardha,2025,0,SYNTHETIC_DEMO
+BID0216,PRJ044,Water Supply,ClearWater Systems Ltd,1842000,55,66,Water distribution pipeline and public standposts,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0217,PRJ044,Water Supply,PublicWorks Solutions Services,2257000,43,69,Water distribution pipeline and public standposts,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0218,PRJ044,Water Supply,Reliable Civil Works,2309000,42,80,Water distribution pipeline and public standposts,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0219,PRJ044,Water Supply,Sunrise Contractors Ltd,2226000,55,78,Water distribution pipeline and public standposts,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0220,PRJ044,Water Supply,Shakti Projects Services,2566000,52,71,Water distribution pipeline and public standposts,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0221,PRJ045,Water Supply,Omkar Construction,4184000,104,73,Community water pipeline with storage tank and valves,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0222,PRJ045,Water Supply,BlueRiver Projects,3857000,105,63,Community water pipeline with storage tank and valves,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0223,PRJ045,Water Supply,Western Infra Ltd,4161000,96,73,Community water pipeline with storage tank and valves,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0224,PRJ045,Water Supply,Maharashtra BuildCo Ltd,4000000,108,68,Community water pipeline with storage tank and valves,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0225,PRJ045,Water Supply,SilverOak Infrastructure,7639000,93,94,Community water pipeline with storage tank and valves,True,Nashik,2025,1,SYNTHETIC_DEMO
+BID0226,PRJ046,Drainage,UrbanEdge Contractors,1702000,70,97,Roadside drainage construction and repair,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0227,PRJ046,Drainage,Western Infra Pvt Ltd,1628000,80,82,Roadside drainage construction and repair,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0228,PRJ046,Drainage,UrbanEdge Contractors,1958000,76,74,Roadside drainage construction and repair,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0229,PRJ046,Drainage,Aarav Infra Pvt Ltd,1881000,76,85,Roadside drainage construction and repair,False,Nashik,2024,0,SYNTHETIC_DEMO
+BID0230,PRJ046,Drainage,Maharashtra BuildCo,2328000,72,62,Roadside drainage construction and repair,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0231,PRJ047,Water Supply,SilverOak Infrastructure Ltd,3171000,75,80,Water distribution pipeline and public standposts,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0232,PRJ047,Water Supply,BlueRiver Projects,2804000,62,56,Water distribution pipeline and public standposts,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0233,PRJ047,Water Supply,BrightPath Engineering,3394000,86,79,Water distribution pipeline and public standposts,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0234,PRJ047,Water Supply,MetroBuild Services,1385000,61,81,Water distribution pipeline and public standposts,True,Amravati,2025,1,SYNTHETIC_DEMO
+BID0235,PRJ047,Water Supply,UrbanEdge Contractors Ltd,2694000,69,70,Water distribution pipeline and public standposts,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0236,PRJ048,Drainage,SilverOak Infrastructure Pvt Ltd,2458000,147,60,Covered stormwater drain with concrete lining,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0237,PRJ048,Drainage,Unity Infrastructure Ltd,2604000,157,56,Covered stormwater drain with concrete lining,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0238,PRJ048,Drainage,MetroBuild Services,2616000,164,63,Covered stormwater drain with concrete lining,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0239,PRJ048,Drainage,BlueRiver Projects Pvt Ltd,2975000,150,68,Covered stormwater drain with concrete lining,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0240,PRJ048,Drainage,CivicBuild Pvt Ltd,2497000,152,76,Covered stormwater drain with concrete lining,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0241,PRJ049,Health Centre Renovation,Sahyadri Contractors Services,2368000,120,66,"Public health centre roof, flooring and access improvements",True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0242,PRJ049,Health Centre Renovation,ClearWater Systems Pvt Ltd,2681000,133,72,"Public health centre roof, flooring and access improvements",True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0243,PRJ049,Health Centre Renovation,PublicWorks Solutions Pvt Ltd,3042000,95,70,"Public health centre roof, flooring and access improvements",True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0244,PRJ049,Health Centre Renovation,BrightPath Engineering Ltd,2246000,112,83,"Public health centre roof, flooring and access improvements",True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0245,PRJ049,Health Centre Renovation,GreenField Engineering Pvt Ltd,2679000,128,68,"Public health centre roof, flooring and access improvements",True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0246,PRJ050,Road Construction,MetroBuild Services Services,5515000,118,74,Internal cement concrete road with side drains,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0247,PRJ050,Road Construction,Omkar Construction Ltd,5800000,130,68,Internal cement concrete road with side drains,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0248,PRJ050,Road Construction,Maharashtra BuildCo Ltd,4593000,91,81,Internal cement concrete road with side drains,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0249,PRJ050,Road Construction,GreenField Engineering Ltd,4728000,86,79,Internal cement concrete road with side drains,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0250,PRJ050,Road Construction,BrightPath Engineering,6857000,116,84,Internal cement concrete road with side drains,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0251,PRJ051,Road Construction,RuralReach Projects Pvt Ltd,5797000,178,71,Internal cement concrete road with side drains,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0252,PRJ051,Road Construction,BlueRiver Projects,6829000,180,81,Internal cement concrete road with side drains,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0253,PRJ051,Road Construction,Sunrise Contractors Pvt Ltd,5715000,164,64,Internal cement concrete road with side drains,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0254,PRJ051,Road Construction,UrbanEdge Contractors Ltd,5818000,147,89,Internal cement concrete road with side drains,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0255,PRJ051,Road Construction,UrbanEdge Contractors Ltd,5818000,147,89,Internal cement concrete road with side drains,True,Solapur,2025,1,SYNTHETIC_DEMO
+BID0256,PRJ052,Road Construction,CivicBuild Pvt Ltd,5807000,179,84,Internal cement concrete road with side drains,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0257,PRJ052,Road Construction,Western Infra,6553000,192,76,Internal cement concrete road with side drains,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0258,PRJ052,Road Construction,GreenField Engineering Pvt Ltd,4864000,156,72,Internal cement concrete road with side drains,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0259,PRJ052,Road Construction,CivicBuild Pvt Ltd,5303000,175,76,Internal cement concrete road with side drains,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0260,PRJ052,Road Construction,CivicBuild,6015000,178,80,Internal cement concrete road with side drains,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0261,PRJ053,Street Lighting,RuralReach Projects,594000,36,78,Replacement of streetlight fixtures and wiring,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0262,PRJ053,Street Lighting,Western Infra Services,795000,37,63,Replacement of streetlight fixtures and wiring,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0263,PRJ053,Street Lighting,BrightPath Engineering Ltd,778000,37,69,Replacement of streetlight fixtures and wiring,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0264,PRJ053,Street Lighting,Aarav Infra Ltd,865000,32,71,Replacement of streetlight fixtures and wiring,False,Wardha,2025,0,SYNTHETIC_DEMO
+BID0265,PRJ053,Street Lighting,JanSeva Projects Pvt Ltd,835000,31,79,Replacement of streetlight fixtures and wiring,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0266,PRJ054,Community Hall,UrbanEdge Contractors Services,2544000,90,76,Community hall civil construction with electrical works,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0267,PRJ054,Community Hall,Maharashtra BuildCo Pvt Ltd,2865000,101,85,Community hall civil construction with electrical works,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0268,PRJ054,Community Hall,UrbanEdge Contractors,2287000,61,85,Community hall civil construction with electrical works,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0269,PRJ054,Community Hall,UrbanEdge Contractors Pvt Ltd,2322000,86,64,Community hall civil construction with electrical works,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0270,PRJ054,Community Hall,RuralReach Projects Ltd,2191000,42,83,Community hall civil construction with electrical works,True,Wardha,2024,1,SYNTHETIC_DEMO
+BID0271,PRJ055,Drainage,Western Infra,2882000,46,72,Roadside drainage construction and repair,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0272,PRJ055,Drainage,MetroBuild Services Pvt Ltd,2886000,51,68,Roadside drainage construction and repair,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0273,PRJ055,Drainage,CivicBuild,2926000,40,66,Roadside drainage construction and repair,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0274,PRJ055,Drainage,JanSeva Projects,2881000,35,96,Roadside drainage construction and repair,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0275,PRJ055,Drainage,Sahyadri Contractors Services,2512000,46,87,Roadside drainage construction and repair,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0276,PRJ056,Water Supply,AquaLine Works Services,2585000,115,59,Water distribution pipeline and public standposts,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0277,PRJ056,Water Supply,Unity Infrastructure Pvt Ltd,3318000,134,69,Water distribution pipeline and public standposts,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0278,PRJ056,Water Supply,Sunrise Contractors Pvt Ltd,3182000,127,94,Water distribution pipeline and public standposts,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0279,PRJ056,Water Supply,JanSeva Projects,3069000,129,97,Water distribution pipeline and public standposts,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0280,PRJ056,Water Supply,AquaLine Works,2665000,150,78,Water distribution pipeline and public standposts,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0281,PRJ057,Water Supply,AquaLine Works,2918000,86,64,Community water pipeline with storage tank and valves,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0282,PRJ057,Water Supply,Omkar Construction,3161000,85,93,Community water pipeline with storage tank and valves,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0283,PRJ057,Water Supply,Sahyadri Contractors Ltd,3060000,85,78,Community water pipeline with storage tank and valves,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0284,PRJ057,Water Supply,BrightPath Engineering Services,2982000,76,88,Community water pipeline with storage tank and valves,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0285,PRJ057,Water Supply,Western Infra Services,2800000,71,82,Community water pipeline with storage tank and valves,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0286,PRJ058,Health Centre Renovation,Unity Infrastructure Pvt Ltd,3018000,163,83,"Public health centre roof, flooring and access improvements",True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0287,PRJ058,Health Centre Renovation,Shakti Projects,2971000,130,61,"Public health centre roof, flooring and access improvements",True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0288,PRJ058,Health Centre Renovation,MetroBuild Services Pvt Ltd,3120000,137,73,"Public health centre roof, flooring and access improvements",True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0289,PRJ058,Health Centre Renovation,RuralReach Projects,3069000,152,80,"Public health centre roof, flooring and access improvements",True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0290,PRJ058,Health Centre Renovation,Evergreen Engineering,3315000,131,85,"Public health centre roof, flooring and access improvements",True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0291,PRJ059,Water Supply,GreenField Engineering Pvt Ltd,4344000,69,83,Water distribution pipeline and public standposts,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0292,PRJ059,Water Supply,Pioneer Civil Ltd,3989000,51,79,Water distribution pipeline and public standposts,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0293,PRJ059,Water Supply,UrbanEdge Contractors Services,3974000,55,70,Water distribution pipeline and public standposts,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0294,PRJ059,Water Supply,Prime Works Ltd,3217000,45,56,Water distribution pipeline and public standposts,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0295,PRJ059,Water Supply,GreenField Engineering,3983000,58,71,Water distribution pipeline and public standposts,False,Pune,2025,0,SYNTHETIC_DEMO
+BID0296,PRJ060,Road Construction,Shakti Projects Services,3661000,174,84,"BT road resurfacing, standard width and drainage provisions",True,Thane,2025,0,SYNTHETIC_DEMO
+BID0297,PRJ060,Road Construction,Prime Works Services,4159000,156,74,"BT road resurfacing, standard width and drainage provisions",True,Thane,2025,0,SYNTHETIC_DEMO
+BID0298,PRJ060,Road Construction,Maharashtra BuildCo Services,3918000,162,92,"BT road resurfacing, standard width and drainage provisions",False,Thane,2025,0,SYNTHETIC_DEMO
+BID0299,PRJ060,Road Construction,Unity Infrastructure Ltd,4005000,182,82,"BT road resurfacing, standard width and drainage provisions",True,Thane,2023,0,SYNTHETIC_DEMO
+BID0300,PRJ060,Road Construction,Prime Works Ltd,4290000,171,63,"BT road resurfacing, standard width and drainage provisions",True,Thane,2024,0,SYNTHETIC_DEMO
+BID0301,PRJ061,Drainage,ClearWater Systems Services,3183000,150,84,Village drainage channel and culvert improvements,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0302,PRJ061,Drainage,UrbanEdge Contractors Pvt Ltd,3421000,152,61,Village drainage channel and culvert improvements,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0303,PRJ061,Drainage,ClearWater Systems Pvt Ltd,3392000,165,99,Village drainage channel and culvert improvements,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0304,PRJ061,Drainage,Maharashtra BuildCo Pvt Ltd,3597000,117,76,Village drainage channel and culvert improvements,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0305,PRJ061,Drainage,Prime Works Services,3858000,163,79,Village drainage channel and culvert improvements,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0306,PRJ062,Health Centre Renovation,SilverOak Infrastructure,4219000,91,63,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0307,PRJ062,Health Centre Renovation,Reliable Civil Works Services,7125000,83,70,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2023,1,SYNTHETIC_DEMO
+BID0308,PRJ062,Health Centre Renovation,PublicWorks Solutions Pvt Ltd,4087000,111,79,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0309,PRJ062,Health Centre Renovation,BlueRiver Projects,3333000,97,87,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0310,PRJ062,Health Centre Renovation,PublicWorks Solutions Ltd,3581000,91,76,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0311,PRJ063,Road Construction,Sunrise Contractors Services,4537000,82,71,Internal cement concrete road with side drains,False,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0312,PRJ063,Road Construction,Evergreen Engineering Pvt Ltd,4910000,85,55,Internal cement concrete road with side drains,False,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0313,PRJ063,Road Construction,Sahyadri Contractors,5747000,98,59,Internal cement concrete road with side drains,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0314,PRJ063,Road Construction,Reliable Civil Works Services,6263000,114,68,Internal cement concrete road with side drains,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0315,PRJ063,Road Construction,Sunrise Contractors Ltd,6090000,88,77,Internal cement concrete road with side drains,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0316,PRJ064,Community Hall,Omkar Construction Pvt Ltd,3344000,90,77,Community hall civil construction with electrical works,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0317,PRJ064,Community Hall,JanSeva Projects Ltd,4308000,120,96,Community hall civil construction with electrical works,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0318,PRJ064,Community Hall,Prime Works Ltd,4172000,108,81,Community hall civil construction with electrical works,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0319,PRJ064,Community Hall,Maharashtra BuildCo Pvt Ltd,3998000,90,67,Community hall civil construction with electrical works,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0320,PRJ064,Community Hall,Unity Infrastructure,3681000,95,71,Community hall civil construction with electrical works,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0321,PRJ065,Community Hall,BrightPath Engineering,4828000,208,48,Renovation of existing community hall and roof repair,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0322,PRJ065,Community Hall,Nirman Associates Services,4757000,182,67,Renovation of existing community hall and roof repair,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0323,PRJ065,Community Hall,Sahyadri Contractors Pvt Ltd,3967000,189,80,Renovation of existing community hall and roof repair,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0324,PRJ065,Community Hall,Shakti Projects,3715000,197,81,Renovation of existing community hall and roof repair,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0325,PRJ065,Community Hall,Unity Infrastructure Pvt Ltd,5268000,168,72,Renovation of existing community hall and roof repair,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0326,PRJ066,Drainage,Aarav Infra Services,2415000,148,86,Roadside drainage construction and repair,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0327,PRJ066,Drainage,Unity Infrastructure Ltd,2834000,183,71,Roadside drainage construction and repair,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0328,PRJ066,Drainage,PublicWorks Solutions Services,2059000,157,58,Roadside drainage construction and repair,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0329,PRJ066,Drainage,Omkar Construction Ltd,2431000,152,71,Roadside drainage construction and repair,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0330,PRJ066,Drainage,UrbanEdge Contractors,1936000,164,70,Roadside drainage construction and repair,False,Pune,2025,0,SYNTHETIC_DEMO
+BID0331,PRJ067,Drainage,Shakti Projects,2125000,121,78,Village drainage channel and culvert improvements,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0332,PRJ067,Drainage,AquaLine Works Ltd,2320000,79,74,Village drainage channel and culvert improvements,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0333,PRJ067,Drainage,GreenField Engineering Pvt Ltd,2660000,133,79,Village drainage channel and culvert improvements,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0334,PRJ067,Drainage,Nirman Associates Services,2128000,127,70,Village drainage channel and culvert improvements,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0335,PRJ067,Drainage,AquaLine Works Services,2515000,123,66,Village drainage channel and culvert improvements,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0336,PRJ068,School Renovation,Evergreen Engineering Pvt Ltd,1421000,32,79,School toilet block renovation and water connection,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0337,PRJ068,School Renovation,Pioneer Civil Ltd,1734000,29,90,School toilet block renovation and water connection,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0338,PRJ068,School Renovation,Shakti Projects,1529000,33,68,School toilet block renovation and water connection,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0339,PRJ068,School Renovation,Pioneer Civil Ltd,1156000,38,83,School toilet block renovation and water connection,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0340,PRJ068,School Renovation,Pioneer Civil Ltd,1156000,38,83,School toilet block renovation and water connection,True,Solapur,2025,1,SYNTHETIC_DEMO
+BID0341,PRJ069,Community Hall,BlueRiver Projects Services,4660000,139,84,Multipurpose public hall with basic sanitation facilities,False,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0342,PRJ069,Community Hall,Western Infra Pvt Ltd,4240000,130,81,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0343,PRJ069,Community Hall,ClearWater Systems Ltd,4025000,193,76,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0344,PRJ069,Community Hall,Sunrise Contractors Pvt Ltd,4897000,135,72,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0345,PRJ069,Community Hall,Sunrise Contractors Ltd,4495000,140,82,Multipurpose public hall with basic sanitation facilities,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0346,PRJ070,School Renovation,MetroBuild Services,1837000,96,76,"Classroom repair, painting, flooring and sanitation",False,Amravati,2024,0,SYNTHETIC_DEMO
+BID0347,PRJ070,School Renovation,UrbanEdge Contractors Pvt Ltd,2024000,119,77,"Classroom repair, painting, flooring and sanitation",True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0348,PRJ070,School Renovation,Sunrise Contractors Services,1854000,99,76,"Classroom repair, painting, flooring and sanitation",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0349,PRJ070,School Renovation,BrightPath Engineering,1705000,71,80,"Classroom repair, painting, flooring and sanitation",False,Amravati,2025,0,SYNTHETIC_DEMO
+BID0350,PRJ070,School Renovation,Aarav Infra Ltd,2125000,78,65,"Classroom repair, painting, flooring and sanitation",True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0351,PRJ071,Street Lighting,Unity Infrastructure Pvt Ltd,990000,60,89,Replacement of streetlight fixtures and wiring,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0352,PRJ071,Street Lighting,BlueRiver Projects Services,1080000,55,75,Replacement of streetlight fixtures and wiring,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0353,PRJ071,Street Lighting,CivicBuild Ltd,999000,64,68,Replacement of streetlight fixtures and wiring,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0354,PRJ071,Street Lighting,PublicWorks Solutions Pvt Ltd,1013000,68,68,Replacement of streetlight fixtures and wiring,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0355,PRJ071,Street Lighting,JanSeva Projects Pvt Ltd,903000,60,72,Replacement of streetlight fixtures and wiring,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0356,PRJ072,Road Construction,Sunrise Contractors Pvt Ltd,4773000,97,75,Village access road resurfacing and shoulder repair,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0357,PRJ072,Road Construction,BlueRiver Projects Ltd,4430000,121,78,Village access road resurfacing and shoulder repair,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0358,PRJ072,Road Construction,AquaLine Works Ltd,4146000,83,87,Village access road resurfacing and shoulder repair,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0359,PRJ072,Road Construction,Pioneer Civil,1739000,72,85,Village access road resurfacing and shoulder repair,True,Satara,2026,1,SYNTHETIC_DEMO
+BID0360,PRJ072,Road Construction,Omkar Construction Services,4187000,107,86,Village access road resurfacing and shoulder repair,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0361,PRJ073,Water Supply,Pioneer Civil,3712000,81,63,Water distribution pipeline and public standposts,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0362,PRJ073,Water Supply,PublicWorks Solutions,3468000,92,82,Water distribution pipeline and public standposts,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0363,PRJ073,Water Supply,BlueRiver Projects,3738000,78,73,Water distribution pipeline and public standposts,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0364,PRJ073,Water Supply,ClearWater Systems Pvt Ltd,3606000,77,70,Water distribution pipeline and public standposts,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0365,PRJ073,Water Supply,CivicBuild Services,3536000,90,74,Water distribution pipeline and public standposts,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0366,PRJ074,Community Hall,Pioneer Civil,3477000,75,90,Community hall civil construction with electrical works,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0367,PRJ074,Community Hall,Sunrise Contractors,3953000,79,65,Community hall civil construction with electrical works,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0368,PRJ074,Community Hall,Reliable Civil Works Pvt Ltd,4175000,73,85,Community hall civil construction with electrical works,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0369,PRJ074,Community Hall,Omkar Construction,4508000,98,81,Community hall civil construction with electrical works,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0370,PRJ074,Community Hall,Shakti Projects Ltd,4130000,76,72,Community hall civil construction with electrical works,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0371,PRJ075,Road Construction,Pioneer Civil Pvt Ltd,3884000,63,94,"BT road resurfacing, standard width and drainage provisions",True,Pune,2025,0,SYNTHETIC_DEMO
+BID0372,PRJ075,Road Construction,SilverOak Infrastructure,3917000,58,56,"BT road resurfacing, standard width and drainage provisions",True,Pune,2023,0,SYNTHETIC_DEMO
+BID0373,PRJ075,Road Construction,BrightPath Engineering Services,3703000,70,75,"BT road resurfacing, standard width and drainage provisions",True,Pune,2026,0,SYNTHETIC_DEMO
+BID0374,PRJ075,Road Construction,Evergreen Engineering Services,2842000,57,85,"BT road resurfacing, standard width and drainage provisions",True,Pune,2024,0,SYNTHETIC_DEMO
+BID0375,PRJ075,Road Construction,BlueRiver Projects Pvt Ltd,3998000,54,70,"BT road resurfacing, standard width and drainage provisions",True,Pune,2024,0,SYNTHETIC_DEMO
+BID0376,PRJ076,Road Construction,Western Infra Services,4035000,210,72,Village access road resurfacing and shoulder repair,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0377,PRJ076,Road Construction,Nirman Associates,4792000,208,85,Village access road resurfacing and shoulder repair,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0378,PRJ076,Road Construction,Western Infra Services,4026000,184,75,Village access road resurfacing and shoulder repair,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0379,PRJ076,Road Construction,Prime Works Ltd,1827000,182,64,Village access road resurfacing and shoulder repair,True,Solapur,2025,1,SYNTHETIC_DEMO
+BID0380,PRJ076,Road Construction,ClearWater Systems,4779000,166,78,Village access road resurfacing and shoulder repair,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0381,PRJ077,Community Hall,Nirman Associates,2856000,120,70,Renovation of existing community hall and roof repair,False,Solapur,2026,0,SYNTHETIC_DEMO
+BID0382,PRJ077,Community Hall,Western Infra Pvt Ltd,3244000,131,86,Renovation of existing community hall and roof repair,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0383,PRJ077,Community Hall,MetroBuild Services Ltd,2352000,114,86,Renovation of existing community hall and roof repair,False,Solapur,2026,0,SYNTHETIC_DEMO
+BID0384,PRJ077,Community Hall,BrightPath Engineering Pvt Ltd,2556000,122,82,Renovation of existing community hall and roof repair,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0385,PRJ077,Community Hall,Prime Works Services,2590000,124,78,Renovation of existing community hall and roof repair,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0386,PRJ078,Street Lighting,PublicWorks Solutions,415000,25,66,Solar street lighting for public roads,True,Pune,2025,1,SYNTHETIC_DEMO
+BID0387,PRJ078,Street Lighting,ClearWater Systems Pvt Ltd,1144000,25,54,Solar street lighting for public roads,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0388,PRJ078,Street Lighting,Sahyadri Contractors,1114000,23,75,Solar street lighting for public roads,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0389,PRJ078,Street Lighting,RuralReach Projects Services,1057000,26,83,Solar street lighting for public roads,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0390,PRJ078,Street Lighting,BlueRiver Projects,971000,28,73,Solar street lighting for public roads,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0391,PRJ079,Community Hall,Evergreen Engineering,4723000,194,82,Multipurpose public hall with basic sanitation facilities,False,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0392,PRJ079,Community Hall,Evergreen Engineering Services,4119000,216,69,Multipurpose public hall with basic sanitation facilities,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0393,PRJ079,Community Hall,BlueRiver Projects Services,3871000,210,57,Multipurpose public hall with basic sanitation facilities,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0394,PRJ079,Community Hall,Evergreen Engineering Ltd,4162000,167,83,Multipurpose public hall with basic sanitation facilities,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0395,PRJ079,Community Hall,JanSeva Projects Services,4799000,186,80,Multipurpose public hall with basic sanitation facilities,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0396,PRJ080,School Renovation,CivicBuild Services,2163000,95,74,School toilet block renovation and water connection,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0397,PRJ080,School Renovation,Evergreen Engineering Pvt Ltd,1984000,110,66,School toilet block renovation and water connection,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0398,PRJ080,School Renovation,Pioneer Civil Ltd,2020000,108,81,School toilet block renovation and water connection,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0399,PRJ080,School Renovation,Reliable Civil Works Services,2010000,108,48,School toilet block renovation and water connection,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0400,PRJ080,School Renovation,Sunrise Contractors Pvt Ltd,2116000,89,57,School toilet block renovation and water connection,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0401,PRJ081,Health Centre Renovation,Evergreen Engineering Pvt Ltd,4241000,174,97,Clinic room renovation with electrical and plumbing work,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0402,PRJ081,Health Centre Renovation,Pioneer Civil Ltd,3391000,194,93,Clinic room renovation with electrical and plumbing work,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0403,PRJ081,Health Centre Renovation,ClearWater Systems Ltd,3433000,185,66,Clinic room renovation with electrical and plumbing work,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0404,PRJ081,Health Centre Renovation,UrbanEdge Contractors Services,3877000,164,51,Clinic room renovation with electrical and plumbing work,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0405,PRJ081,Health Centre Renovation,PublicWorks Solutions,1941000,172,90,Clinic room renovation with electrical and plumbing work,True,Wardha,2023,1,SYNTHETIC_DEMO
+BID0406,PRJ082,Street Lighting,JanSeva Projects Pvt Ltd,1053000,28,77,Solar street lighting for public roads,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0407,PRJ082,Street Lighting,CivicBuild Ltd,906000,25,69,Solar street lighting for public roads,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0408,PRJ082,Street Lighting,Omkar Construction,983000,29,69,Solar street lighting for public roads,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0409,PRJ082,Street Lighting,SilverOak Infrastructure Services,834000,31,60,Solar street lighting for public roads,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0410,PRJ082,Street Lighting,Evergreen Engineering,1070000,32,61,Solar street lighting for public roads,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0411,PRJ083,Drainage,Reliable Civil Works Pvt Ltd,1943000,42,80,Roadside drainage construction and repair,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0412,PRJ083,Drainage,Unity Infrastructure Ltd,2258000,48,74,Roadside drainage construction and repair,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0413,PRJ083,Drainage,JanSeva Projects Pvt Ltd,1588000,44,67,Roadside drainage construction and repair,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0414,PRJ083,Drainage,Maharashtra BuildCo Pvt Ltd,1788000,46,54,Roadside drainage construction and repair,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0415,PRJ083,Drainage,PublicWorks Solutions Ltd,1733000,51,72,Roadside drainage construction and repair,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0416,PRJ084,Road Construction,Sunrise Contractors,4046000,93,60,Village access road resurfacing and shoulder repair,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0417,PRJ084,Road Construction,JanSeva Projects Ltd,4487000,126,60,Village access road resurfacing and shoulder repair,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0418,PRJ084,Road Construction,Prime Works Ltd,4788000,112,77,Village access road resurfacing and shoulder repair,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0419,PRJ084,Road Construction,ClearWater Systems Pvt Ltd,5132000,131,73,Village access road resurfacing and shoulder repair,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0420,PRJ084,Road Construction,Sahyadri Contractors Pvt Ltd,3931000,88,68,Village access road resurfacing and shoulder repair,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0421,PRJ085,Community Hall,ClearWater Systems Services,3346000,122,81,Renovation of existing community hall and roof repair,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0422,PRJ085,Community Hall,BlueRiver Projects Ltd,2813000,149,87,Renovation of existing community hall and roof repair,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0423,PRJ085,Community Hall,CivicBuild Ltd,3237000,102,78,Renovation of existing community hall and roof repair,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0424,PRJ085,Community Hall,BrightPath Engineering Ltd,3106000,135,82,Renovation of existing community hall and roof repair,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0425,PRJ085,Community Hall,BrightPath Engineering Ltd,3106000,135,82,Renovation of existing community hall and roof repair,True,Kolhapur,2024,1,SYNTHETIC_DEMO
+BID0426,PRJ086,Community Hall,Maharashtra BuildCo,3432000,89,76,Community hall civil construction with electrical works,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0427,PRJ086,Community Hall,Pioneer Civil Services,3759000,84,88,Community hall civil construction with electrical works,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0428,PRJ086,Community Hall,AquaLine Works,3342000,107,80,Community hall civil construction with electrical works,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0429,PRJ086,Community Hall,Evergreen Engineering Ltd,3432000,116,64,Community hall civil construction with electrical works,False,Wardha,2024,0,SYNTHETIC_DEMO
+BID0430,PRJ086,Community Hall,Reliable Civil Works,4068000,107,69,Community hall civil construction with electrical works,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0431,PRJ087,School Renovation,BrightPath Engineering Services,1907000,92,57,School toilet block renovation and water connection,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0432,PRJ087,School Renovation,RuralReach Projects,1665000,67,87,School toilet block renovation and water connection,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0433,PRJ087,School Renovation,Evergreen Engineering,2117000,95,66,School toilet block renovation and water connection,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0434,PRJ087,School Renovation,Pioneer Civil Ltd,2096000,84,63,School toilet block renovation and water connection,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0435,PRJ087,School Renovation,BrightPath Engineering Services,773000,82,76,School toilet block renovation and water connection,True,Solapur,2024,1,SYNTHETIC_DEMO
+BID0436,PRJ088,Water Supply,Shakti Projects Pvt Ltd,3084000,136,73,"Borewell, pump installation and water storage system",True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0437,PRJ088,Water Supply,Aarav Infra Pvt Ltd,4860000,131,85,"Borewell, pump installation and water storage system",True,Solapur,2023,1,SYNTHETIC_DEMO
+BID0438,PRJ088,Water Supply,Shakti Projects Pvt Ltd,3697000,124,70,"Borewell, pump installation and water storage system",True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0439,PRJ088,Water Supply,GreenField Engineering Services,3130000,150,67,"Borewell, pump installation and water storage system",True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0440,PRJ088,Water Supply,Maharashtra BuildCo Pvt Ltd,3286000,137,75,"Borewell, pump installation and water storage system",True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0441,PRJ089,Road Construction,CivicBuild Services,4620000,152,65,Village access road resurfacing and shoulder repair,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0442,PRJ089,Road Construction,Reliable Civil Works,4487000,113,72,Village access road resurfacing and shoulder repair,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0443,PRJ089,Road Construction,Sahyadri Contractors Pvt Ltd,4625000,148,78,Village access road resurfacing and shoulder repair,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0444,PRJ089,Road Construction,Nirman Associates,5138000,118,61,Village access road resurfacing and shoulder repair,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0445,PRJ089,Road Construction,MetroBuild Services Ltd,4945000,109,77,Village access road resurfacing and shoulder repair,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0446,PRJ090,Health Centre Renovation,Aarav Infra Ltd,2955000,122,81,Primary health centre repair and sanitation upgrade,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0447,PRJ090,Health Centre Renovation,Reliable Civil Works Ltd,2723000,106,68,Primary health centre repair and sanitation upgrade,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0448,PRJ090,Health Centre Renovation,Omkar Construction Services,3164000,111,71,Primary health centre repair and sanitation upgrade,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0449,PRJ090,Health Centre Renovation,Maharashtra BuildCo,2657000,124,65,Primary health centre repair and sanitation upgrade,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0450,PRJ090,Health Centre Renovation,RuralReach Projects Pvt Ltd,3485000,142,66,Primary health centre repair and sanitation upgrade,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0451,PRJ091,Street Lighting,AquaLine Works,1008000,25,95,Replacement of streetlight fixtures and wiring,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0452,PRJ091,Street Lighting,CivicBuild Ltd,1098000,18,63,Replacement of streetlight fixtures and wiring,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0453,PRJ091,Street Lighting,AquaLine Works Pvt Ltd,973000,18,60,Replacement of streetlight fixtures and wiring,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0454,PRJ091,Street Lighting,Sunrise Contractors Services,1002000,22,93,Replacement of streetlight fixtures and wiring,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0455,PRJ091,Street Lighting,ClearWater Systems,938000,22,69,Replacement of streetlight fixtures and wiring,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0456,PRJ092,Health Centre Renovation,Maharashtra BuildCo Pvt Ltd,4463000,80,75,Clinic room renovation with electrical and plumbing work,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0457,PRJ092,Health Centre Renovation,SilverOak Infrastructure Services,4577000,136,58,Clinic room renovation with electrical and plumbing work,True,Wardha,2024,1,SYNTHETIC_DEMO
+BID0458,PRJ092,Health Centre Renovation,Prime Works Ltd,4637000,30,69,Clinic room renovation with electrical and plumbing work,True,Wardha,2025,1,SYNTHETIC_DEMO
+BID0459,PRJ092,Health Centre Renovation,BrightPath Engineering Services,3805000,89,54,Clinic room renovation with electrical and plumbing work,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0460,PRJ092,Health Centre Renovation,AquaLine Works Ltd,5478000,86,78,Clinic room renovation with electrical and plumbing work,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0461,PRJ093,Health Centre Renovation,UrbanEdge Contractors Pvt Ltd,4843000,128,80,"Public health centre roof, flooring and access improvements",True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0462,PRJ093,Health Centre Renovation,ClearWater Systems Ltd,4984000,152,73,"Public health centre roof, flooring and access improvements",True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0463,PRJ093,Health Centre Renovation,Sahyadri Contractors Ltd,4217000,150,99,"Public health centre roof, flooring and access improvements",True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0464,PRJ093,Health Centre Renovation,ClearWater Systems Pvt Ltd,4372000,165,73,"Public health centre roof, flooring and access improvements",True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0465,PRJ093,Health Centre Renovation,GreenField Engineering Pvt Ltd,4729000,151,71,"Public health centre roof, flooring and access improvements",True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0466,PRJ094,Street Lighting,SilverOak Infrastructure,825000,42,84,Solar street lighting for public roads,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0467,PRJ094,Street Lighting,UrbanEdge Contractors Pvt Ltd,993000,48,83,Solar street lighting for public roads,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0468,PRJ094,Street Lighting,CivicBuild Pvt Ltd,950000,42,80,Solar street lighting for public roads,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0469,PRJ094,Street Lighting,UrbanEdge Contractors Pvt Ltd,978000,50,87,Solar street lighting for public roads,False,Satara,2024,0,SYNTHETIC_DEMO
+BID0470,PRJ094,Street Lighting,ClearWater Systems Services,969000,47,86,Solar street lighting for public roads,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0471,PRJ095,Street Lighting,Omkar Construction Services,671000,24,59,LED streetlights with poles and electrical installation,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0472,PRJ095,Street Lighting,Nirman Associates Pvt Ltd,605000,24,70,LED streetlights with poles and electrical installation,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0473,PRJ095,Street Lighting,Nirman Associates Ltd,746000,24,76,LED streetlights with poles and electrical installation,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0474,PRJ095,Street Lighting,Nirman Associates,786000,22,73,LED streetlights with poles and electrical installation,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0475,PRJ095,Street Lighting,Aarav Infra Pvt Ltd,855000,25,74,LED streetlights with poles and electrical installation,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0476,PRJ096,Health Centre Renovation,Maharashtra BuildCo Services,2473000,110,68,Primary health centre repair and sanitation upgrade,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0477,PRJ096,Health Centre Renovation,Prime Works Services,2244000,121,84,Primary health centre repair and sanitation upgrade,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0478,PRJ096,Health Centre Renovation,JanSeva Projects Services,2399000,132,55,Primary health centre repair and sanitation upgrade,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0479,PRJ096,Health Centre Renovation,Evergreen Engineering Services,2622000,116,76,Primary health centre repair and sanitation upgrade,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0480,PRJ096,Health Centre Renovation,Sahyadri Contractors,2526000,159,62,Primary health centre repair and sanitation upgrade,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0481,PRJ097,Health Centre Renovation,RuralReach Projects Services,971000,107,97,"Public health centre roof, flooring and access improvements",True,Nashik,2023,1,SYNTHETIC_DEMO
+BID0482,PRJ097,Health Centre Renovation,ClearWater Systems,2190000,88,77,"Public health centre roof, flooring and access improvements",True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0483,PRJ097,Health Centre Renovation,PublicWorks Solutions Ltd,2242000,105,84,"Public health centre roof, flooring and access improvements",True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0484,PRJ097,Health Centre Renovation,Reliable Civil Works Services,2709000,98,89,"Public health centre roof, flooring and access improvements",True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0485,PRJ097,Health Centre Renovation,JanSeva Projects Pvt Ltd,2227000,96,68,"Public health centre roof, flooring and access improvements",True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0486,PRJ098,Water Supply,Western Infra Ltd,3175000,106,71,"Borewell, pump installation and water storage system",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0487,PRJ098,Water Supply,SilverOak Infrastructure Pvt Ltd,2725000,118,67,"Borewell, pump installation and water storage system",True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0488,PRJ098,Water Supply,Omkar Construction Pvt Ltd,3249000,116,75,"Borewell, pump installation and water storage system",True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0489,PRJ098,Water Supply,RuralReach Projects,2788000,118,84,"Borewell, pump installation and water storage system",True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0490,PRJ098,Water Supply,Prime Works Pvt Ltd,2616000,106,72,"Borewell, pump installation and water storage system",True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0491,PRJ099,Road Construction,Prime Works,4603000,82,86,Internal cement concrete road with side drains,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0492,PRJ099,Road Construction,Nirman Associates Ltd,3950000,86,85,Internal cement concrete road with side drains,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0493,PRJ099,Road Construction,AquaLine Works Services,4155000,95,75,Internal cement concrete road with side drains,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0494,PRJ099,Road Construction,GreenField Engineering,5190000,104,62,Internal cement concrete road with side drains,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0495,PRJ099,Road Construction,Nirman Associates Pvt Ltd,4506000,79,77,Internal cement concrete road with side drains,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0496,PRJ100,Water Supply,Sahyadri Contractors Services,3384000,80,77,Water distribution pipeline and public standposts,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0497,PRJ100,Water Supply,SilverOak Infrastructure,3130000,76,82,Water distribution pipeline and public standposts,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0498,PRJ100,Water Supply,Sahyadri Contractors Ltd,3803000,78,71,Water distribution pipeline and public standposts,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0499,PRJ100,Water Supply,BrightPath Engineering,3359000,85,61,Water distribution pipeline and public standposts,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0500,PRJ100,Water Supply,RuralReach Projects,2510000,74,63,Water distribution pipeline and public standposts,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0501,PRJ101,Health Centre Renovation,UrbanEdge Contractors Ltd,3464000,88,72,"Public health centre roof, flooring and access improvements",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0502,PRJ101,Health Centre Renovation,JanSeva Projects Pvt Ltd,3211000,87,97,"Public health centre roof, flooring and access improvements",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0503,PRJ101,Health Centre Renovation,Pioneer Civil Services,2958000,96,85,"Public health centre roof, flooring and access improvements",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0504,PRJ101,Health Centre Renovation,BlueRiver Projects Ltd,3587000,83,71,"Public health centre roof, flooring and access improvements",True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0505,PRJ101,Health Centre Renovation,Pioneer Civil Pvt Ltd,3477000,100,86,"Public health centre roof, flooring and access improvements",True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0506,PRJ102,Drainage,Reliable Civil Works Pvt Ltd,1975000,41,82,Roadside drainage construction and repair,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0507,PRJ102,Drainage,Prime Works Pvt Ltd,2241000,49,70,Roadside drainage construction and repair,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0508,PRJ102,Drainage,Maharashtra BuildCo Pvt Ltd,2284000,46,65,Roadside drainage construction and repair,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0509,PRJ102,Drainage,Reliable Civil Works Pvt Ltd,2515000,43,73,Roadside drainage construction and repair,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0510,PRJ102,Drainage,Reliable Civil Works Pvt Ltd,2515000,43,73,Roadside drainage construction and repair,True,Wardha,2026,1,SYNTHETIC_DEMO
+BID0511,PRJ103,Drainage,CivicBuild Services,2509000,142,81,Roadside drainage construction and repair,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0512,PRJ103,Drainage,Western Infra Pvt Ltd,2519000,176,78,Roadside drainage construction and repair,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0513,PRJ103,Drainage,BrightPath Engineering Pvt Ltd,2824000,129,77,Roadside drainage construction and repair,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0514,PRJ103,Drainage,Western Infra,2962000,137,77,Roadside drainage construction and repair,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0515,PRJ103,Drainage,Omkar Construction,2804000,129,54,Roadside drainage construction and repair,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0516,PRJ104,Road Construction,BlueRiver Projects Ltd,4415000,110,76,Village access road resurfacing and shoulder repair,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0517,PRJ104,Road Construction,RuralReach Projects Ltd,4376000,111,73,Village access road resurfacing and shoulder repair,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0518,PRJ104,Road Construction,Sahyadri Contractors Pvt Ltd,4998000,87,67,Village access road resurfacing and shoulder repair,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0519,PRJ104,Road Construction,Sahyadri Contractors Services,4245000,86,74,Village access road resurfacing and shoulder repair,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0520,PRJ104,Road Construction,UrbanEdge Contractors Pvt Ltd,5079000,108,78,Village access road resurfacing and shoulder repair,True,Satara,2024,0,SYNTHETIC_DEMO
+BID0521,PRJ105,Drainage,GreenField Engineering Pvt Ltd,3112000,141,69,Village drainage channel and culvert improvements,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0522,PRJ105,Drainage,Aarav Infra Pvt Ltd,2974000,160,66,Village drainage channel and culvert improvements,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0523,PRJ105,Drainage,Western Infra Ltd,3321000,180,79,Village drainage channel and culvert improvements,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0524,PRJ105,Drainage,BrightPath Engineering,3054000,130,91,Village drainage channel and culvert improvements,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0525,PRJ105,Drainage,Western Infra,2774000,169,82,Village drainage channel and culvert improvements,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0526,PRJ106,Community Hall,Aarav Infra Services,3166000,156,75,Multipurpose public hall with basic sanitation facilities,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0527,PRJ106,Community Hall,UrbanEdge Contractors Pvt Ltd,3136000,142,67,Multipurpose public hall with basic sanitation facilities,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0528,PRJ106,Community Hall,Pioneer Civil Services,3998000,112,77,Multipurpose public hall with basic sanitation facilities,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0529,PRJ106,Community Hall,BrightPath Engineering Ltd,3974000,140,74,Multipurpose public hall with basic sanitation facilities,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0530,PRJ106,Community Hall,AquaLine Works Ltd,3123000,136,89,Multipurpose public hall with basic sanitation facilities,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0531,PRJ107,Health Centre Renovation,MetroBuild Services Pvt Ltd,3195000,69,73,Primary health centre repair and sanitation upgrade,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0532,PRJ107,Health Centre Renovation,Nirman Associates Services,2944000,73,79,Primary health centre repair and sanitation upgrade,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0533,PRJ107,Health Centre Renovation,SilverOak Infrastructure Services,3424000,72,71,Primary health centre repair and sanitation upgrade,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0534,PRJ107,Health Centre Renovation,Sunrise Contractors Pvt Ltd,2800000,63,77,Primary health centre repair and sanitation upgrade,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0535,PRJ107,Health Centre Renovation,GreenField Engineering Pvt Ltd,3467000,70,81,Primary health centre repair and sanitation upgrade,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0536,PRJ108,Drainage,ClearWater Systems,2903000,50,76,Village drainage channel and culvert improvements,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0537,PRJ108,Drainage,AquaLine Works Services,2882000,50,94,Village drainage channel and culvert improvements,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0538,PRJ108,Drainage,Omkar Construction Pvt Ltd,3036000,52,63,Village drainage channel and culvert improvements,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0539,PRJ108,Drainage,CivicBuild Ltd,2775000,50,90,Village drainage channel and culvert improvements,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0540,PRJ108,Drainage,Omkar Construction Ltd,3222000,46,75,Village drainage channel and culvert improvements,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0541,PRJ109,Drainage,SilverOak Infrastructure Services,1860000,100,82,Roadside drainage construction and repair,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0542,PRJ109,Drainage,Sahyadri Contractors Services,1498000,94,65,Roadside drainage construction and repair,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0543,PRJ109,Drainage,Shakti Projects Ltd,1832000,111,74,Roadside drainage construction and repair,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0544,PRJ109,Drainage,Aarav Infra Pvt Ltd,1574000,102,71,Roadside drainage construction and repair,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0545,PRJ109,Drainage,Evergreen Engineering Services,1589000,107,68,Roadside drainage construction and repair,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0546,PRJ110,Health Centre Renovation,Nirman Associates Pvt Ltd,3441000,149,89,Clinic room renovation with electrical and plumbing work,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0547,PRJ110,Health Centre Renovation,PublicWorks Solutions Services,4807000,150,57,Clinic room renovation with electrical and plumbing work,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0548,PRJ110,Health Centre Renovation,BrightPath Engineering Pvt Ltd,4619000,148,83,Clinic room renovation with electrical and plumbing work,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0549,PRJ110,Health Centre Renovation,ClearWater Systems Ltd,3257000,179,63,Clinic room renovation with electrical and plumbing work,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0550,PRJ110,Health Centre Renovation,PublicWorks Solutions Pvt Ltd,4492000,162,66,Clinic room renovation with electrical and plumbing work,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0551,PRJ111,Road Construction,Reliable Civil Works Services,1504000,135,60,Internal cement concrete road with side drains,True,Thane,2023,1,SYNTHETIC_DEMO
+BID0552,PRJ111,Road Construction,Maharashtra BuildCo,4710000,148,99,Internal cement concrete road with side drains,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0553,PRJ111,Road Construction,SilverOak Infrastructure,3524000,154,83,Internal cement concrete road with side drains,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0554,PRJ111,Road Construction,GreenField Engineering Ltd,3743000,162,71,Internal cement concrete road with side drains,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0555,PRJ111,Road Construction,Sahyadri Contractors Services,1411000,81,80,Internal cement concrete road with side drains,True,Thane,2024,1,SYNTHETIC_DEMO
+BID0556,PRJ112,Road Construction,Prime Works Services,3218000,175,71,Internal cement concrete road with side drains,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0557,PRJ112,Road Construction,BrightPath Engineering,2688000,162,80,Internal cement concrete road with side drains,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0558,PRJ112,Road Construction,BrightPath Engineering Services,3935000,182,65,Internal cement concrete road with side drains,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0559,PRJ112,Road Construction,Omkar Construction,4050000,181,58,Internal cement concrete road with side drains,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0560,PRJ112,Road Construction,BrightPath Engineering Ltd,3900000,149,75,Internal cement concrete road with side drains,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0561,PRJ113,Street Lighting,Reliable Civil Works Services,818000,36,68,LED streetlights with poles and electrical installation,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0562,PRJ113,Street Lighting,Pioneer Civil Pvt Ltd,675000,46,68,LED streetlights with poles and electrical installation,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0563,PRJ113,Street Lighting,MetroBuild Services,862000,58,73,LED streetlights with poles and electrical installation,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0564,PRJ113,Street Lighting,BrightPath Engineering Pvt Ltd,855000,82,64,LED streetlights with poles and electrical installation,False,Wardha,2024,1,SYNTHETIC_DEMO
+BID0565,PRJ113,Street Lighting,Sahyadri Contractors,833000,56,71,LED streetlights with poles and electrical installation,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0566,PRJ114,Health Centre Renovation,AquaLine Works Pvt Ltd,3607000,62,90,Clinic room renovation with electrical and plumbing work,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0567,PRJ114,Health Centre Renovation,Western Infra Pvt Ltd,4911000,74,76,Clinic room renovation with electrical and plumbing work,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0568,PRJ114,Health Centre Renovation,Omkar Construction Pvt Ltd,3756000,60,81,Clinic room renovation with electrical and plumbing work,False,Pune,2024,0,SYNTHETIC_DEMO
+BID0569,PRJ114,Health Centre Renovation,Reliable Civil Works,4312000,78,82,Clinic room renovation with electrical and plumbing work,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0570,PRJ114,Health Centre Renovation,RuralReach Projects Services,3441000,75,66,Clinic room renovation with electrical and plumbing work,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0571,PRJ115,Community Hall,RuralReach Projects Pvt Ltd,4329000,128,52,Renovation of existing community hall and roof repair,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0572,PRJ115,Community Hall,Reliable Civil Works Ltd,4388000,163,85,Renovation of existing community hall and roof repair,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0573,PRJ115,Community Hall,SilverOak Infrastructure Pvt Ltd,4701000,143,86,Renovation of existing community hall and roof repair,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0574,PRJ115,Community Hall,JanSeva Projects Pvt Ltd,4752000,137,82,Renovation of existing community hall and roof repair,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0575,PRJ115,Community Hall,GreenField Engineering Services,4059000,154,63,Renovation of existing community hall and roof repair,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0576,PRJ116,Community Hall,BlueRiver Projects,4164000,165,83,Community hall civil construction with electrical works,False,Solapur,2024,0,SYNTHETIC_DEMO
+BID0577,PRJ116,Community Hall,CivicBuild Pvt Ltd,5054000,188,75,Community hall civil construction with electrical works,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0578,PRJ116,Community Hall,UrbanEdge Contractors Services,5165000,136,72,Community hall civil construction with electrical works,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0579,PRJ116,Community Hall,CivicBuild Ltd,5179000,172,73,Community hall civil construction with electrical works,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0580,PRJ116,Community Hall,GreenField Engineering Services,4773000,128,72,Community hall civil construction with electrical works,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0581,PRJ117,Health Centre Renovation,SilverOak Infrastructure Services,3804000,122,94,"Public health centre roof, flooring and access improvements",True,Pune,2023,0,SYNTHETIC_DEMO
+BID0582,PRJ117,Health Centre Renovation,Nirman Associates Ltd,3741000,102,78,"Public health centre roof, flooring and access improvements",True,Pune,2025,0,SYNTHETIC_DEMO
+BID0583,PRJ117,Health Centre Renovation,Prime Works Pvt Ltd,3825000,123,66,"Public health centre roof, flooring and access improvements",True,Pune,2024,0,SYNTHETIC_DEMO
+BID0584,PRJ117,Health Centre Renovation,RuralReach Projects Services,3610000,91,65,"Public health centre roof, flooring and access improvements",True,Pune,2024,0,SYNTHETIC_DEMO
+BID0585,PRJ117,Health Centre Renovation,UrbanEdge Contractors Pvt Ltd,3879000,116,69,"Public health centre roof, flooring and access improvements",True,Pune,2023,0,SYNTHETIC_DEMO
+BID0586,PRJ118,Health Centre Renovation,Omkar Construction Services,3866000,120,78,"Public health centre roof, flooring and access improvements",True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0587,PRJ118,Health Centre Renovation,RuralReach Projects Services,3419000,106,58,"Public health centre roof, flooring and access improvements",True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0588,PRJ118,Health Centre Renovation,Sahyadri Contractors Ltd,3724000,92,62,"Public health centre roof, flooring and access improvements",True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0589,PRJ118,Health Centre Renovation,PublicWorks Solutions Services,2967000,119,69,"Public health centre roof, flooring and access improvements",True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0590,PRJ118,Health Centre Renovation,UrbanEdge Contractors Pvt Ltd,4165000,98,58,"Public health centre roof, flooring and access improvements",True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0591,PRJ119,Community Hall,Aarav Infra,3949000,185,81,Multipurpose public hall with basic sanitation facilities,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0592,PRJ119,Community Hall,Shakti Projects,4077000,220,87,Multipurpose public hall with basic sanitation facilities,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0593,PRJ119,Community Hall,Aarav Infra Ltd,3606000,200,91,Multipurpose public hall with basic sanitation facilities,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0594,PRJ119,Community Hall,BlueRiver Projects,3921000,182,70,Multipurpose public hall with basic sanitation facilities,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0595,PRJ119,Community Hall,BlueRiver Projects,3921000,182,70,Multipurpose public hall with basic sanitation facilities,True,Thane,2023,1,SYNTHETIC_DEMO
+BID0596,PRJ120,Drainage,SilverOak Infrastructure,3223000,113,66,Covered stormwater drain with concrete lining,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0597,PRJ120,Drainage,Western Infra,3509000,131,57,Covered stormwater drain with concrete lining,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0598,PRJ120,Drainage,Prime Works,2869000,95,69,Covered stormwater drain with concrete lining,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0599,PRJ120,Drainage,PublicWorks Solutions,3166000,96,66,Covered stormwater drain with concrete lining,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0600,PRJ120,Drainage,AquaLine Works Services,2843000,119,76,Covered stormwater drain with concrete lining,False,Solapur,2025,0,SYNTHETIC_DEMO
+BID0601,PRJ121,Drainage,ClearWater Systems Pvt Ltd,2616000,65,77,Village drainage channel and culvert improvements,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0602,PRJ121,Drainage,Omkar Construction,2405000,75,88,Village drainage channel and culvert improvements,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0603,PRJ121,Drainage,Sunrise Contractors Pvt Ltd,2986000,71,60,Village drainage channel and culvert improvements,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0604,PRJ121,Drainage,RuralReach Projects Services,2910000,69,60,Village drainage channel and culvert improvements,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0605,PRJ121,Drainage,JanSeva Projects Pvt Ltd,2578000,66,92,Village drainage channel and culvert improvements,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0606,PRJ122,School Renovation,GreenField Engineering Pvt Ltd,2232000,109,75,School toilet block renovation and water connection,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0607,PRJ122,School Renovation,MetroBuild Services,1719000,119,81,School toilet block renovation and water connection,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0608,PRJ122,School Renovation,Sahyadri Contractors Pvt Ltd,2053000,128,72,School toilet block renovation and water connection,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0609,PRJ122,School Renovation,JanSeva Projects Ltd,2196000,99,75,School toilet block renovation and water connection,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0610,PRJ122,School Renovation,Nirman Associates Pvt Ltd,2028000,116,72,School toilet block renovation and water connection,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0611,PRJ123,Water Supply,Prime Works,2988000,60,92,"Borewell, pump installation and water storage system",True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0612,PRJ123,Water Supply,Shakti Projects,3433000,64,75,"Borewell, pump installation and water storage system",True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0613,PRJ123,Water Supply,Omkar Construction Services,4255000,73,84,"Borewell, pump installation and water storage system",False,Amravati,2024,0,SYNTHETIC_DEMO
+BID0614,PRJ123,Water Supply,GreenField Engineering Ltd,3241000,66,81,"Borewell, pump installation and water storage system",True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0615,PRJ123,Water Supply,Evergreen Engineering,3350000,57,93,"Borewell, pump installation and water storage system",True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0616,PRJ124,Community Hall,GreenField Engineering Ltd,3837000,83,78,Multipurpose public hall with basic sanitation facilities,False,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0617,PRJ124,Community Hall,Prime Works Services,4186000,95,76,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0618,PRJ124,Community Hall,BlueRiver Projects,4292000,95,63,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0619,PRJ124,Community Hall,Unity Infrastructure Services,4347000,99,68,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0620,PRJ124,Community Hall,Western Infra,3985000,97,73,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0621,PRJ125,Drainage,ClearWater Systems Ltd,2118000,51,84,Covered stormwater drain with concrete lining,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0622,PRJ125,Drainage,Aarav Infra Ltd,2534000,56,82,Covered stormwater drain with concrete lining,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0623,PRJ125,Drainage,Unity Infrastructure Ltd,3227000,45,84,Covered stormwater drain with concrete lining,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0624,PRJ125,Drainage,Aarav Infra Ltd,2319000,40,55,Covered stormwater drain with concrete lining,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0625,PRJ125,Drainage,Pioneer Civil Pvt Ltd,2766000,51,71,Covered stormwater drain with concrete lining,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0626,PRJ126,School Renovation,PublicWorks Solutions Ltd,1063000,103,56,"Classroom repair, painting, flooring and sanitation",True,Satara,2024,0,SYNTHETIC_DEMO
+BID0627,PRJ126,School Renovation,GreenField Engineering Pvt Ltd,1319000,94,71,"Classroom repair, painting, flooring and sanitation",True,Satara,2024,0,SYNTHETIC_DEMO
+BID0628,PRJ126,School Renovation,Sunrise Contractors Ltd,1531000,87,84,"Classroom repair, painting, flooring and sanitation",True,Satara,2024,0,SYNTHETIC_DEMO
+BID0629,PRJ126,School Renovation,PublicWorks Solutions Pvt Ltd,1280000,99,83,"Classroom repair, painting, flooring and sanitation",True,Satara,2024,0,SYNTHETIC_DEMO
+BID0630,PRJ126,School Renovation,MetroBuild Services,1370000,110,85,"Classroom repair, painting, flooring and sanitation",True,Satara,2023,0,SYNTHETIC_DEMO
+BID0631,PRJ127,Water Supply,Aarav Infra Ltd,1966000,54,76,"Borewell, pump installation and water storage system",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0632,PRJ127,Water Supply,Shakti Projects Services,1807000,46,81,"Borewell, pump installation and water storage system",True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0633,PRJ127,Water Supply,Sunrise Contractors Pvt Ltd,2466000,59,69,"Borewell, pump installation and water storage system",True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0634,PRJ127,Water Supply,Nirman Associates Pvt Ltd,2455000,54,62,"Borewell, pump installation and water storage system",True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0635,PRJ127,Water Supply,Sahyadri Contractors,2383000,63,86,"Borewell, pump installation and water storage system",True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0636,PRJ128,Street Lighting,Western Infra Services,753000,32,72,Solar street lighting for public roads,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0637,PRJ128,Street Lighting,PublicWorks Solutions,1085000,33,80,Solar street lighting for public roads,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0638,PRJ128,Street Lighting,SilverOak Infrastructure Pvt Ltd,1051000,41,64,Solar street lighting for public roads,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0639,PRJ128,Street Lighting,Nirman Associates Services,1036000,26,81,Solar street lighting for public roads,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0640,PRJ128,Street Lighting,PublicWorks Solutions Services,886000,28,73,Solar street lighting for public roads,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0641,PRJ129,Street Lighting,SilverOak Infrastructure,793000,54,73,Replacement of streetlight fixtures and wiring,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0642,PRJ129,Street Lighting,Unity Infrastructure Services,820000,72,73,Replacement of streetlight fixtures and wiring,True,Amravati,2023,1,SYNTHETIC_DEMO
+BID0643,PRJ129,Street Lighting,GreenField Engineering Ltd,792000,36,61,Replacement of streetlight fixtures and wiring,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0644,PRJ129,Street Lighting,Omkar Construction Pvt Ltd,835000,44,70,Replacement of streetlight fixtures and wiring,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0645,PRJ129,Street Lighting,Evergreen Engineering Pvt Ltd,719000,41,77,Replacement of streetlight fixtures and wiring,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0646,PRJ130,Street Lighting,JanSeva Projects Pvt Ltd,1067000,19,57,LED streetlights with poles and electrical installation,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0647,PRJ130,Street Lighting,Maharashtra BuildCo Services,1227000,28,67,LED streetlights with poles and electrical installation,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0648,PRJ130,Street Lighting,Omkar Construction,1077000,13,76,LED streetlights with poles and electrical installation,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0649,PRJ130,Street Lighting,Evergreen Engineering,1054000,31,65,LED streetlights with poles and electrical installation,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0650,PRJ130,Street Lighting,Prime Works Services,1027000,22,78,LED streetlights with poles and electrical installation,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0651,PRJ131,School Renovation,JanSeva Projects Pvt Ltd,1758000,70,71,"Classroom repair, painting, flooring and sanitation",True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0652,PRJ131,School Renovation,Maharashtra BuildCo Pvt Ltd,1441000,76,77,"Classroom repair, painting, flooring and sanitation",True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0653,PRJ131,School Renovation,Shakti Projects Ltd,1183000,80,75,"Classroom repair, painting, flooring and sanitation",True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0654,PRJ131,School Renovation,AquaLine Works Pvt Ltd,1537000,96,85,"Classroom repair, painting, flooring and sanitation",True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0655,PRJ131,School Renovation,Aarav Infra Ltd,1476000,85,88,"Classroom repair, painting, flooring and sanitation",False,Wardha,2026,0,SYNTHETIC_DEMO
+BID0656,PRJ132,Drainage,Unity Infrastructure Pvt Ltd,3013000,121,88,Village drainage channel and culvert improvements,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0657,PRJ132,Drainage,Omkar Construction,5491000,112,62,Village drainage channel and culvert improvements,True,Pune,2024,1,SYNTHETIC_DEMO
+BID0658,PRJ132,Drainage,CivicBuild Pvt Ltd,2904000,110,75,Village drainage channel and culvert improvements,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0659,PRJ132,Drainage,Sunrise Contractors,3374000,115,75,Village drainage channel and culvert improvements,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0660,PRJ132,Drainage,MetroBuild Services,2989000,134,53,Village drainage channel and culvert improvements,False,Pune,2024,0,SYNTHETIC_DEMO
+BID0661,PRJ133,Water Supply,Evergreen Engineering Pvt Ltd,3802000,114,74,"Borewell, pump installation and water storage system",True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0662,PRJ133,Water Supply,CivicBuild,3452000,118,89,"Borewell, pump installation and water storage system",True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0663,PRJ133,Water Supply,Prime Works Services,3282000,112,63,"Borewell, pump installation and water storage system",True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0664,PRJ133,Water Supply,Sunrise Contractors,3121000,120,69,"Borewell, pump installation and water storage system",True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0665,PRJ133,Water Supply,ClearWater Systems Pvt Ltd,4445000,118,88,"Borewell, pump installation and water storage system",True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0666,PRJ134,Drainage,SilverOak Infrastructure Ltd,1926000,60,64,Village drainage channel and culvert improvements,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0667,PRJ134,Drainage,ClearWater Systems Ltd,1702000,55,81,Village drainage channel and culvert improvements,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0668,PRJ134,Drainage,ClearWater Systems Services,1869000,51,76,Village drainage channel and culvert improvements,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0669,PRJ134,Drainage,Evergreen Engineering Ltd,695000,65,83,Village drainage channel and culvert improvements,True,Wardha,2026,1,SYNTHETIC_DEMO
+BID0670,PRJ134,Drainage,AquaLine Works,1892000,56,90,Village drainage channel and culvert improvements,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0671,PRJ135,School Renovation,RuralReach Projects Pvt Ltd,1627000,85,68,School building roof repair and classroom improvements,False,Pune,2025,0,SYNTHETIC_DEMO
+BID0672,PRJ135,School Renovation,Reliable Civil Works,1540000,73,74,School building roof repair and classroom improvements,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0673,PRJ135,School Renovation,JanSeva Projects,1512000,73,81,School building roof repair and classroom improvements,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0674,PRJ135,School Renovation,SilverOak Infrastructure,1686000,78,79,School building roof repair and classroom improvements,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0675,PRJ135,School Renovation,Pioneer Civil Services,1754000,81,75,School building roof repair and classroom improvements,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0676,PRJ136,School Renovation,RuralReach Projects Ltd,1826000,98,69,School building roof repair and classroom improvements,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0677,PRJ136,School Renovation,ClearWater Systems Ltd,1856000,99,72,School building roof repair and classroom improvements,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0678,PRJ136,School Renovation,GreenField Engineering Ltd,1782000,110,85,School building roof repair and classroom improvements,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0679,PRJ136,School Renovation,Prime Works Pvt Ltd,3606000,130,81,School building roof repair and classroom improvements,True,Nagpur,2024,1,SYNTHETIC_DEMO
+BID0680,PRJ136,School Renovation,Prime Works Pvt Ltd,3606000,130,81,School building roof repair and classroom improvements,True,Nagpur,2025,1,SYNTHETIC_DEMO
+BID0681,PRJ137,Street Lighting,Reliable Civil Works Services,1110000,64,61,LED streetlights with poles and electrical installation,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0682,PRJ137,Street Lighting,Omkar Construction Ltd,1232000,58,69,LED streetlights with poles and electrical installation,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0683,PRJ137,Street Lighting,Sahyadri Contractors,976000,70,60,LED streetlights with poles and electrical installation,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0684,PRJ137,Street Lighting,ClearWater Systems,1173000,73,81,LED streetlights with poles and electrical installation,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0685,PRJ137,Street Lighting,GreenField Engineering Ltd,1184000,70,66,LED streetlights with poles and electrical installation,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0686,PRJ138,Health Centre Renovation,ClearWater Systems Pvt Ltd,3677000,145,60,Primary health centre repair and sanitation upgrade,True,Amravati,2023,1,SYNTHETIC_DEMO
+BID0687,PRJ138,Health Centre Renovation,Aarav Infra Ltd,3209000,75,82,Primary health centre repair and sanitation upgrade,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0688,PRJ138,Health Centre Renovation,MetroBuild Services Services,3070000,74,83,Primary health centre repair and sanitation upgrade,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0689,PRJ138,Health Centre Renovation,Aarav Infra Ltd,3293000,80,80,Primary health centre repair and sanitation upgrade,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0690,PRJ138,Health Centre Renovation,GreenField Engineering Ltd,2639000,85,82,Primary health centre repair and sanitation upgrade,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0691,PRJ139,Street Lighting,Maharashtra BuildCo Ltd,1185000,34,88,LED streetlights with poles and electrical installation,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0692,PRJ139,Street Lighting,GreenField Engineering Ltd,1119000,27,82,LED streetlights with poles and electrical installation,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0693,PRJ139,Street Lighting,UrbanEdge Contractors Pvt Ltd,1039000,40,89,LED streetlights with poles and electrical installation,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0694,PRJ139,Street Lighting,RuralReach Projects Services,487000,42,96,LED streetlights with poles and electrical installation,False,Nashik,2023,1,SYNTHETIC_DEMO
+BID0695,PRJ139,Street Lighting,BrightPath Engineering,1325000,38,92,LED streetlights with poles and electrical installation,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0696,PRJ140,Drainage,GreenField Engineering,3849000,80,91,Village drainage channel and culvert improvements,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0697,PRJ140,Drainage,UrbanEdge Contractors Pvt Ltd,2935000,99,80,Village drainage channel and culvert improvements,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0698,PRJ140,Drainage,BlueRiver Projects Services,2729000,87,54,Village drainage channel and culvert improvements,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0699,PRJ140,Drainage,Western Infra Pvt Ltd,3448000,92,70,Village drainage channel and culvert improvements,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0700,PRJ140,Drainage,Sahyadri Contractors Services,3270000,103,70,Village drainage channel and culvert improvements,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0701,PRJ141,Health Centre Renovation,Aarav Infra,3895000,115,76,Clinic room renovation with electrical and plumbing work,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0702,PRJ141,Health Centre Renovation,Maharashtra BuildCo Ltd,3154000,133,86,Clinic room renovation with electrical and plumbing work,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0703,PRJ141,Health Centre Renovation,ClearWater Systems,3140000,130,80,Clinic room renovation with electrical and plumbing work,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0704,PRJ141,Health Centre Renovation,MetroBuild Services,3257000,100,79,Clinic room renovation with electrical and plumbing work,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0705,PRJ141,Health Centre Renovation,UrbanEdge Contractors Services,3509000,143,85,Clinic room renovation with electrical and plumbing work,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0706,PRJ142,School Renovation,GreenField Engineering Services,1566000,45,84,School building roof repair and classroom improvements,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0707,PRJ142,School Renovation,RuralReach Projects Pvt Ltd,1556000,40,76,School building roof repair and classroom improvements,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0708,PRJ142,School Renovation,BlueRiver Projects Services,1580000,25,73,School building roof repair and classroom improvements,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0709,PRJ142,School Renovation,Maharashtra BuildCo Ltd,1528000,32,79,School building roof repair and classroom improvements,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0710,PRJ142,School Renovation,Pioneer Civil Services,1455000,46,91,School building roof repair and classroom improvements,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0711,PRJ143,Road Construction,UrbanEdge Contractors,3869000,161,85,"BT road resurfacing, standard width and drainage provisions",True,Satara,2026,0,SYNTHETIC_DEMO
+BID0712,PRJ143,Road Construction,RuralReach Projects Ltd,4368000,170,83,"BT road resurfacing, standard width and drainage provisions",True,Satara,2024,0,SYNTHETIC_DEMO
+BID0713,PRJ143,Road Construction,GreenField Engineering Ltd,4446000,157,74,"BT road resurfacing, standard width and drainage provisions",True,Satara,2025,0,SYNTHETIC_DEMO
+BID0714,PRJ143,Road Construction,PublicWorks Solutions Ltd,4345000,146,85,"BT road resurfacing, standard width and drainage provisions",True,Satara,2026,0,SYNTHETIC_DEMO
+BID0715,PRJ143,Road Construction,Sunrise Contractors Ltd,4381000,165,87,"BT road resurfacing, standard width and drainage provisions",True,Satara,2023,0,SYNTHETIC_DEMO
+BID0716,PRJ144,Road Construction,BlueRiver Projects Ltd,3372000,154,74,Internal cement concrete road with side drains,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0717,PRJ144,Road Construction,AquaLine Works Ltd,3340000,150,74,Internal cement concrete road with side drains,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0718,PRJ144,Road Construction,RuralReach Projects Pvt Ltd,2835000,155,73,Internal cement concrete road with side drains,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0719,PRJ144,Road Construction,RuralReach Projects Services,3321000,160,75,Internal cement concrete road with side drains,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0720,PRJ144,Road Construction,Sunrise Contractors Ltd,3597000,182,69,Internal cement concrete road with side drains,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0721,PRJ145,Road Construction,Sunrise Contractors Services,3700000,129,72,"BT road resurfacing, standard width and drainage provisions",True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0722,PRJ145,Road Construction,Prime Works Pvt Ltd,3899000,165,64,"BT road resurfacing, standard width and drainage provisions",True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0723,PRJ145,Road Construction,Evergreen Engineering Services,3991000,147,84,"BT road resurfacing, standard width and drainage provisions",True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0724,PRJ145,Road Construction,RuralReach Projects Services,3991000,109,74,"BT road resurfacing, standard width and drainage provisions",True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0725,PRJ145,Road Construction,Nirman Associates,4784000,146,78,"BT road resurfacing, standard width and drainage provisions",True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0726,PRJ146,Street Lighting,RuralReach Projects Ltd,871000,68,65,Solar street lighting for public roads,False,Wardha,2025,1,SYNTHETIC_DEMO
+BID0727,PRJ146,Street Lighting,BlueRiver Projects Services,976000,28,75,Solar street lighting for public roads,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0728,PRJ146,Street Lighting,Omkar Construction,896000,41,70,Solar street lighting for public roads,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0729,PRJ146,Street Lighting,Western Infra,974000,33,93,Solar street lighting for public roads,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0730,PRJ146,Street Lighting,Nirman Associates,952000,46,84,Solar street lighting for public roads,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0731,PRJ147,School Renovation,UrbanEdge Contractors Ltd,2078000,104,88,School building roof repair and classroom improvements,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0732,PRJ147,School Renovation,Shakti Projects Pvt Ltd,2210000,81,71,School building roof repair and classroom improvements,False,Thane,2025,0,SYNTHETIC_DEMO
+BID0733,PRJ147,School Renovation,SilverOak Infrastructure Ltd,2585000,94,42,School building roof repair and classroom improvements,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0734,PRJ147,School Renovation,UrbanEdge Contractors,1825000,90,86,School building roof repair and classroom improvements,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0735,PRJ147,School Renovation,Shakti Projects Services,2112000,107,70,School building roof repair and classroom improvements,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0736,PRJ148,Community Hall,Reliable Civil Works,3388000,141,73,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0737,PRJ148,Community Hall,Pioneer Civil Services,5226000,174,98,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0738,PRJ148,Community Hall,Western Infra Pvt Ltd,4246000,151,60,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0739,PRJ148,Community Hall,Prime Works Pvt Ltd,5023000,125,78,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0740,PRJ148,Community Hall,JanSeva Projects Services,3800000,135,67,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0741,PRJ149,Street Lighting,SilverOak Infrastructure Ltd,855000,30,79,Replacement of streetlight fixtures and wiring,False,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0742,PRJ149,Street Lighting,CivicBuild Pvt Ltd,798000,33,80,Replacement of streetlight fixtures and wiring,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0743,PRJ149,Street Lighting,SilverOak Infrastructure Pvt Ltd,784000,28,70,Replacement of streetlight fixtures and wiring,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0744,PRJ149,Street Lighting,Reliable Civil Works Pvt Ltd,922000,33,67,Replacement of streetlight fixtures and wiring,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0745,PRJ149,Street Lighting,Omkar Construction Services,851000,35,81,Replacement of streetlight fixtures and wiring,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0746,PRJ150,Road Construction,PublicWorks Solutions Ltd,3449000,147,72,Internal cement concrete road with side drains,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0747,PRJ150,Road Construction,Reliable Civil Works Services,3509000,125,81,Internal cement concrete road with side drains,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0748,PRJ150,Road Construction,SilverOak Infrastructure Pvt Ltd,4388000,130,80,Internal cement concrete road with side drains,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0749,PRJ150,Road Construction,MetroBuild Services,2978000,131,75,Internal cement concrete road with side drains,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0750,PRJ150,Road Construction,PublicWorks Solutions,3478000,125,69,Internal cement concrete road with side drains,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0751,PRJ151,Water Supply,CivicBuild,2417000,85,91,Community water pipeline with storage tank and valves,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0752,PRJ151,Water Supply,Nirman Associates,2381000,76,63,Community water pipeline with storage tank and valves,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0753,PRJ151,Water Supply,BrightPath Engineering Pvt Ltd,2956000,64,87,Community water pipeline with storage tank and valves,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0754,PRJ151,Water Supply,Shakti Projects Services,2338000,71,64,Community water pipeline with storage tank and valves,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0755,PRJ151,Water Supply,Reliable Civil Works Services,3082000,79,76,Community water pipeline with storage tank and valves,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0756,PRJ152,Community Hall,JanSeva Projects,4093000,69,93,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0757,PRJ152,Community Hall,Reliable Civil Works Ltd,3611000,96,75,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0758,PRJ152,Community Hall,Nirman Associates Services,3555000,86,79,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0759,PRJ152,Community Hall,RuralReach Projects Services,3107000,101,71,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0760,PRJ152,Community Hall,Evergreen Engineering Ltd,3265000,87,88,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0761,PRJ153,Health Centre Renovation,Sunrise Contractors,3954000,58,83,Clinic room renovation with electrical and plumbing work,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0762,PRJ153,Health Centre Renovation,Sunrise Contractors Ltd,3348000,67,77,Clinic room renovation with electrical and plumbing work,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0763,PRJ153,Health Centre Renovation,Western Infra Services,3549000,60,91,Clinic room renovation with electrical and plumbing work,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0764,PRJ153,Health Centre Renovation,RuralReach Projects Pvt Ltd,3875000,56,63,Clinic room renovation with electrical and plumbing work,False,Thane,2026,0,SYNTHETIC_DEMO
+BID0765,PRJ153,Health Centre Renovation,RuralReach Projects Pvt Ltd,3875000,56,63,Clinic room renovation with electrical and plumbing work,True,Thane,2023,1,SYNTHETIC_DEMO
+BID0766,PRJ154,Street Lighting,MetroBuild Services,915000,47,71,Replacement of streetlight fixtures and wiring,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0767,PRJ154,Street Lighting,AquaLine Works Pvt Ltd,983000,84,84,Replacement of streetlight fixtures and wiring,True,Nashik,2024,1,SYNTHETIC_DEMO
+BID0768,PRJ154,Street Lighting,Shakti Projects Services,1267000,39,73,Replacement of streetlight fixtures and wiring,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0769,PRJ154,Street Lighting,Western Infra,893000,40,85,Replacement of streetlight fixtures and wiring,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0770,PRJ154,Street Lighting,Sunrise Contractors,1034000,46,74,Replacement of streetlight fixtures and wiring,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0771,PRJ155,School Renovation,AquaLine Works Ltd,1201000,39,75,School toilet block renovation and water connection,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0772,PRJ155,School Renovation,Aarav Infra,1439000,29,76,School toilet block renovation and water connection,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0773,PRJ155,School Renovation,BrightPath Engineering,1678000,36,84,School toilet block renovation and water connection,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0774,PRJ155,School Renovation,Pioneer Civil Pvt Ltd,1489000,42,77,School toilet block renovation and water connection,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0775,PRJ155,School Renovation,CivicBuild Pvt Ltd,551000,41,82,School toilet block renovation and water connection,True,Solapur,2024,1,SYNTHETIC_DEMO
+BID0776,PRJ156,Street Lighting,AquaLine Works,816000,24,73,LED streetlights with poles and electrical installation,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0777,PRJ156,Street Lighting,Omkar Construction Pvt Ltd,1046000,14,67,LED streetlights with poles and electrical installation,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0778,PRJ156,Street Lighting,BlueRiver Projects Services,868000,17,65,LED streetlights with poles and electrical installation,True,Nagpur,2023,0,SYNTHETIC_DEMO
+BID0779,PRJ156,Street Lighting,GreenField Engineering Services,1055000,18,79,LED streetlights with poles and electrical installation,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0780,PRJ156,Street Lighting,MetroBuild Services,872000,10,78,LED streetlights with poles and electrical installation,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0781,PRJ157,Community Hall,Maharashtra BuildCo Ltd,4028000,69,63,Renovation of existing community hall and roof repair,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0782,PRJ157,Community Hall,Maharashtra BuildCo Ltd,3612000,87,65,Renovation of existing community hall and roof repair,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0783,PRJ157,Community Hall,Sunrise Contractors,3597000,93,84,Renovation of existing community hall and roof repair,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0784,PRJ157,Community Hall,JanSeva Projects Pvt Ltd,4220000,105,84,Renovation of existing community hall and roof repair,False,Satara,2023,0,SYNTHETIC_DEMO
+BID0785,PRJ157,Community Hall,Aarav Infra Pvt Ltd,3621000,94,80,Renovation of existing community hall and roof repair,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0786,PRJ158,School Renovation,GreenField Engineering Pvt Ltd,1493000,101,99,"Classroom repair, painting, flooring and sanitation",True,Thane,2026,0,SYNTHETIC_DEMO
+BID0787,PRJ158,School Renovation,Unity Infrastructure Pvt Ltd,1650000,56,76,"Classroom repair, painting, flooring and sanitation",True,Thane,2026,1,SYNTHETIC_DEMO
+BID0788,PRJ158,School Renovation,Nirman Associates,1381000,104,76,"Classroom repair, painting, flooring and sanitation",True,Thane,2025,0,SYNTHETIC_DEMO
+BID0789,PRJ158,School Renovation,PublicWorks Solutions,1455000,100,79,"Classroom repair, painting, flooring and sanitation",True,Thane,2023,0,SYNTHETIC_DEMO
+BID0790,PRJ158,School Renovation,Nirman Associates Ltd,1390000,90,67,"Classroom repair, painting, flooring and sanitation",True,Thane,2024,0,SYNTHETIC_DEMO
+BID0791,PRJ159,School Renovation,GreenField Engineering,1372000,62,60,"Classroom repair, painting, flooring and sanitation",True,Satara,2026,0,SYNTHETIC_DEMO
+BID0792,PRJ159,School Renovation,Western Infra Pvt Ltd,1318000,53,82,"Classroom repair, painting, flooring and sanitation",True,Satara,2023,0,SYNTHETIC_DEMO
+BID0793,PRJ159,School Renovation,AquaLine Works Ltd,1075000,73,80,"Classroom repair, painting, flooring and sanitation",True,Satara,2025,0,SYNTHETIC_DEMO
+BID0794,PRJ159,School Renovation,Nirman Associates Services,1418000,48,72,"Classroom repair, painting, flooring and sanitation",False,Satara,2024,0,SYNTHETIC_DEMO
+BID0795,PRJ159,School Renovation,Maharashtra BuildCo,1525000,60,65,"Classroom repair, painting, flooring and sanitation",True,Satara,2024,0,SYNTHETIC_DEMO
+BID0796,PRJ160,Street Lighting,MetroBuild Services Services,683000,46,47,Replacement of streetlight fixtures and wiring,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0797,PRJ160,Street Lighting,Unity Infrastructure,698000,60,88,Replacement of streetlight fixtures and wiring,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0798,PRJ160,Street Lighting,GreenField Engineering Services,697000,54,87,Replacement of streetlight fixtures and wiring,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0799,PRJ160,Street Lighting,CivicBuild Services,584000,54,77,Replacement of streetlight fixtures and wiring,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0800,PRJ160,Street Lighting,Maharashtra BuildCo Services,771000,53,76,Replacement of streetlight fixtures and wiring,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0801,PRJ161,Street Lighting,MetroBuild Services Pvt Ltd,846000,35,77,LED streetlights with poles and electrical installation,False,Amravati,2025,0,SYNTHETIC_DEMO
+BID0802,PRJ161,Street Lighting,Sunrise Contractors,974000,45,80,LED streetlights with poles and electrical installation,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0803,PRJ161,Street Lighting,JanSeva Projects Ltd,954000,33,78,LED streetlights with poles and electrical installation,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0804,PRJ161,Street Lighting,AquaLine Works Pvt Ltd,872000,37,80,LED streetlights with poles and electrical installation,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0805,PRJ161,Street Lighting,Prime Works Services,946000,33,54,LED streetlights with poles and electrical installation,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0806,PRJ162,Drainage,Reliable Civil Works,3364000,159,87,Village drainage channel and culvert improvements,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0807,PRJ162,Drainage,Unity Infrastructure Ltd,2538000,139,73,Village drainage channel and culvert improvements,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0808,PRJ162,Drainage,UrbanEdge Contractors,2731000,329,67,Village drainage channel and culvert improvements,True,Thane,2023,1,SYNTHETIC_DEMO
+BID0809,PRJ162,Drainage,PublicWorks Solutions Services,2806000,155,63,Village drainage channel and culvert improvements,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0810,PRJ162,Drainage,Omkar Construction Services,2858000,157,72,Village drainage channel and culvert improvements,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0811,PRJ163,Street Lighting,Sahyadri Contractors Ltd,615000,31,77,LED streetlights with poles and electrical installation,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0812,PRJ163,Street Lighting,Western Infra Ltd,789000,33,60,LED streetlights with poles and electrical installation,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0813,PRJ163,Street Lighting,Omkar Construction Services,737000,31,89,LED streetlights with poles and electrical installation,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0814,PRJ163,Street Lighting,Maharashtra BuildCo Ltd,821000,40,70,LED streetlights with poles and electrical installation,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0815,PRJ163,Street Lighting,AquaLine Works,864000,34,92,LED streetlights with poles and electrical installation,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0816,PRJ164,Community Hall,Nirman Associates Pvt Ltd,4215000,148,73,Renovation of existing community hall and roof repair,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0817,PRJ164,Community Hall,SilverOak Infrastructure,5051000,146,56,Renovation of existing community hall and roof repair,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0818,PRJ164,Community Hall,CivicBuild,3914000,140,79,Renovation of existing community hall and roof repair,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0819,PRJ164,Community Hall,Sahyadri Contractors Ltd,4434000,165,56,Renovation of existing community hall and roof repair,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0820,PRJ164,Community Hall,RuralReach Projects Pvt Ltd,4532000,112,83,Renovation of existing community hall and roof repair,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0821,PRJ165,Street Lighting,Evergreen Engineering Pvt Ltd,825000,61,89,Replacement of streetlight fixtures and wiring,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0822,PRJ165,Street Lighting,Sahyadri Contractors Ltd,616000,77,71,Replacement of streetlight fixtures and wiring,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0823,PRJ165,Street Lighting,Prime Works Ltd,713000,64,88,Replacement of streetlight fixtures and wiring,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0824,PRJ165,Street Lighting,Western Infra Ltd,792000,70,64,Replacement of streetlight fixtures and wiring,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0825,PRJ165,Street Lighting,GreenField Engineering Services,652000,58,53,Replacement of streetlight fixtures and wiring,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0826,PRJ166,Community Hall,Reliable Civil Works,3365000,98,63,Community hall civil construction with electrical works,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0827,PRJ166,Community Hall,ClearWater Systems,3082000,105,74,Community hall civil construction with electrical works,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0828,PRJ166,Community Hall,Western Infra Ltd,2710000,114,92,Community hall civil construction with electrical works,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0829,PRJ166,Community Hall,Shakti Projects Pvt Ltd,2798000,94,80,Community hall civil construction with electrical works,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0830,PRJ166,Community Hall,ClearWater Systems Ltd,2839000,100,83,Community hall civil construction with electrical works,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0831,PRJ167,School Renovation,ClearWater Systems Services,1366000,107,72,School toilet block renovation and water connection,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0832,PRJ167,School Renovation,Maharashtra BuildCo Ltd,1341000,112,76,School toilet block renovation and water connection,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0833,PRJ167,School Renovation,JanSeva Projects,1253000,128,76,School toilet block renovation and water connection,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0834,PRJ167,School Renovation,Nirman Associates Pvt Ltd,1278000,119,75,School toilet block renovation and water connection,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0835,PRJ167,School Renovation,Evergreen Engineering Pvt Ltd,1095000,119,65,School toilet block renovation and water connection,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0836,PRJ168,Drainage,Sahyadri Contractors Pvt Ltd,3413000,111,54,Village drainage channel and culvert improvements,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0837,PRJ168,Drainage,Sahyadri Contractors Pvt Ltd,3061000,93,80,Village drainage channel and culvert improvements,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0838,PRJ168,Drainage,RuralReach Projects Ltd,6185000,92,68,Village drainage channel and culvert improvements,True,Nagpur,2024,1,SYNTHETIC_DEMO
+BID0839,PRJ168,Drainage,Omkar Construction Ltd,3058000,90,84,Village drainage channel and culvert improvements,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0840,PRJ168,Drainage,AquaLine Works Ltd,2970000,65,72,Village drainage channel and culvert improvements,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0841,PRJ169,Health Centre Renovation,MetroBuild Services,3199000,109,78,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0842,PRJ169,Health Centre Renovation,Pioneer Civil,2590000,164,83,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0843,PRJ169,Health Centre Renovation,Omkar Construction Ltd,2922000,149,67,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0844,PRJ169,Health Centre Renovation,UrbanEdge Contractors Pvt Ltd,2537000,184,67,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0845,PRJ169,Health Centre Renovation,Aarav Infra,3492000,137,81,Clinic room renovation with electrical and plumbing work,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0846,PRJ170,Drainage,MetroBuild Services,1855000,60,68,Village drainage channel and culvert improvements,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0847,PRJ170,Drainage,Evergreen Engineering Services,1779000,64,85,Village drainage channel and culvert improvements,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0848,PRJ170,Drainage,Sahyadri Contractors Ltd,2241000,77,81,Village drainage channel and culvert improvements,True,Solapur,2023,0,SYNTHETIC_DEMO
+BID0849,PRJ170,Drainage,GreenField Engineering Services,1863000,66,68,Village drainage channel and culvert improvements,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0850,PRJ170,Drainage,GreenField Engineering Services,1863000,66,68,Village drainage channel and culvert improvements,True,Solapur,2026,1,SYNTHETIC_DEMO
+BID0851,PRJ171,Street Lighting,Nirman Associates,781000,33,86,Replacement of streetlight fixtures and wiring,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0852,PRJ171,Street Lighting,Prime Works Services,751000,26,57,Replacement of streetlight fixtures and wiring,True,Solapur,2025,0,SYNTHETIC_DEMO
+BID0853,PRJ171,Street Lighting,PublicWorks Solutions Pvt Ltd,627000,36,57,Replacement of streetlight fixtures and wiring,True,Solapur,2024,0,SYNTHETIC_DEMO
+BID0854,PRJ171,Street Lighting,GreenField Engineering Pvt Ltd,669000,33,78,Replacement of streetlight fixtures and wiring,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0855,PRJ171,Street Lighting,CivicBuild Ltd,807000,30,90,Replacement of streetlight fixtures and wiring,True,Solapur,2026,0,SYNTHETIC_DEMO
+BID0856,PRJ172,Water Supply,Sunrise Contractors Ltd,2111000,129,69,Community water pipeline with storage tank and valves,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0857,PRJ172,Water Supply,BlueRiver Projects Ltd,1871000,160,85,Community water pipeline with storage tank and valves,True,Pune,2024,0,SYNTHETIC_DEMO
+BID0858,PRJ172,Water Supply,Aarav Infra,2146000,166,64,Community water pipeline with storage tank and valves,True,Pune,2023,0,SYNTHETIC_DEMO
+BID0859,PRJ172,Water Supply,Nirman Associates Ltd,2420000,172,83,Community water pipeline with storage tank and valves,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0860,PRJ172,Water Supply,AquaLine Works Services,2445000,116,70,Community water pipeline with storage tank and valves,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0861,PRJ173,Drainage,Maharashtra BuildCo,3122000,41,82,Village drainage channel and culvert improvements,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0862,PRJ173,Drainage,Sahyadri Contractors Pvt Ltd,2472000,42,83,Village drainage channel and culvert improvements,False,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0863,PRJ173,Drainage,CivicBuild Ltd,3231000,48,73,Village drainage channel and culvert improvements,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0864,PRJ173,Drainage,ClearWater Systems Pvt Ltd,2218000,45,81,Village drainage channel and culvert improvements,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0865,PRJ173,Drainage,Nirman Associates Pvt Ltd,2789000,46,74,Village drainage channel and culvert improvements,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0866,PRJ174,Community Hall,UrbanEdge Contractors Ltd,4226000,86,95,Renovation of existing community hall and roof repair,True,Amravati,2025,1,SYNTHETIC_DEMO
+BID0867,PRJ174,Community Hall,JanSeva Projects Services,2281000,101,86,Renovation of existing community hall and roof repair,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0868,PRJ174,Community Hall,BlueRiver Projects Pvt Ltd,2289000,101,85,Renovation of existing community hall and roof repair,True,Amravati,2024,0,SYNTHETIC_DEMO
+BID0869,PRJ174,Community Hall,RuralReach Projects,2659000,133,59,Renovation of existing community hall and roof repair,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0870,PRJ174,Community Hall,Sunrise Contractors,2964000,96,83,Renovation of existing community hall and roof repair,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0871,PRJ175,Water Supply,JanSeva Projects Ltd,2020000,136,95,"Borewell, pump installation and water storage system",True,Thane,2023,0,SYNTHETIC_DEMO
+BID0872,PRJ175,Water Supply,Unity Infrastructure Pvt Ltd,2330000,122,77,"Borewell, pump installation and water storage system",True,Thane,2024,0,SYNTHETIC_DEMO
+BID0873,PRJ175,Water Supply,Shakti Projects Pvt Ltd,2564000,137,74,"Borewell, pump installation and water storage system",True,Thane,2026,0,SYNTHETIC_DEMO
+BID0874,PRJ175,Water Supply,Evergreen Engineering,2332000,130,64,"Borewell, pump installation and water storage system",True,Thane,2026,0,SYNTHETIC_DEMO
+BID0875,PRJ175,Water Supply,CivicBuild Pvt Ltd,2571000,146,87,"Borewell, pump installation and water storage system",True,Thane,2023,0,SYNTHETIC_DEMO
+BID0876,PRJ176,School Renovation,Prime Works Ltd,1663000,55,72,"Classroom repair, painting, flooring and sanitation",True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0877,PRJ176,School Renovation,Nirman Associates Pvt Ltd,1976000,66,73,"Classroom repair, painting, flooring and sanitation",True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0878,PRJ176,School Renovation,Aarav Infra,1742000,68,83,"Classroom repair, painting, flooring and sanitation",True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0879,PRJ176,School Renovation,UrbanEdge Contractors Ltd,1733000,72,87,"Classroom repair, painting, flooring and sanitation",True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0880,PRJ176,School Renovation,ClearWater Systems,1956000,62,81,"Classroom repair, painting, flooring and sanitation",True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0881,PRJ177,Drainage,Shakti Projects Pvt Ltd,2533000,122,90,Covered stormwater drain with concrete lining,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0882,PRJ177,Drainage,GreenField Engineering Services,2068000,113,70,Covered stormwater drain with concrete lining,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0883,PRJ177,Drainage,Pioneer Civil,2428000,125,75,Covered stormwater drain with concrete lining,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0884,PRJ177,Drainage,PublicWorks Solutions Pvt Ltd,2582000,153,76,Covered stormwater drain with concrete lining,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0885,PRJ177,Drainage,BlueRiver Projects Services,2351000,152,67,Covered stormwater drain with concrete lining,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0886,PRJ178,Street Lighting,CivicBuild,891000,47,87,Replacement of streetlight fixtures and wiring,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0887,PRJ178,Street Lighting,Omkar Construction Ltd,1127000,48,78,Replacement of streetlight fixtures and wiring,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0888,PRJ178,Street Lighting,RuralReach Projects Services,964000,62,86,Replacement of streetlight fixtures and wiring,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0889,PRJ178,Street Lighting,Prime Works Services,1150000,57,93,Replacement of streetlight fixtures and wiring,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0890,PRJ178,Street Lighting,Pioneer Civil Services,1086000,47,80,Replacement of streetlight fixtures and wiring,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0891,PRJ179,Road Construction,Evergreen Engineering,3145000,87,86,Internal cement concrete road with side drains,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0892,PRJ179,Road Construction,Prime Works Ltd,3440000,106,73,Internal cement concrete road with side drains,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0893,PRJ179,Road Construction,BlueRiver Projects Pvt Ltd,4244000,101,67,Internal cement concrete road with side drains,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0894,PRJ179,Road Construction,JanSeva Projects Ltd,3344000,125,98,Internal cement concrete road with side drains,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0895,PRJ179,Road Construction,Sahyadri Contractors Services,3552000,93,95,Internal cement concrete road with side drains,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0896,PRJ180,Drainage,BlueRiver Projects,2105000,69,60,Village drainage channel and culvert improvements,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0897,PRJ180,Drainage,Aarav Infra,2478000,67,89,Village drainage channel and culvert improvements,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0898,PRJ180,Drainage,Pioneer Civil,1798000,52,74,Village drainage channel and culvert improvements,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0899,PRJ180,Drainage,Sunrise Contractors Ltd,2226000,76,83,Village drainage channel and culvert improvements,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0900,PRJ180,Drainage,Pioneer Civil Services,2053000,55,88,Village drainage channel and culvert improvements,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0901,PRJ181,School Renovation,MetroBuild Services,4533000,58,53,School toilet block renovation and water connection,True,Wardha,2023,1,SYNTHETIC_DEMO
+BID0902,PRJ181,School Renovation,BrightPath Engineering Services,1795000,64,66,School toilet block renovation and water connection,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0903,PRJ181,School Renovation,CivicBuild,2042000,65,74,School toilet block renovation and water connection,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0904,PRJ181,School Renovation,Evergreen Engineering Pvt Ltd,1950000,53,76,School toilet block renovation and water connection,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0905,PRJ181,School Renovation,Western Infra,1594000,57,66,School toilet block renovation and water connection,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0906,PRJ182,School Renovation,CivicBuild Services,2237000,39,62,School toilet block renovation and water connection,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0907,PRJ182,School Renovation,Nirman Associates Ltd,2118000,61,70,School toilet block renovation and water connection,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0908,PRJ182,School Renovation,Aarav Infra,2343000,52,77,School toilet block renovation and water connection,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0909,PRJ182,School Renovation,JanSeva Projects Ltd,2278000,42,90,School toilet block renovation and water connection,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0910,PRJ182,School Renovation,PublicWorks Solutions Ltd,2754000,39,65,School toilet block renovation and water connection,False,Wardha,2024,0,SYNTHETIC_DEMO
+BID0911,PRJ183,Street Lighting,Evergreen Engineering,666000,54,67,LED streetlights with poles and electrical installation,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0912,PRJ183,Street Lighting,Aarav Infra Ltd,816000,57,69,LED streetlights with poles and electrical installation,False,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0913,PRJ183,Street Lighting,UrbanEdge Contractors Services,843000,58,57,LED streetlights with poles and electrical installation,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0914,PRJ183,Street Lighting,MetroBuild Services Services,837000,58,89,LED streetlights with poles and electrical installation,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0915,PRJ183,Street Lighting,Western Infra,770000,51,73,LED streetlights with poles and electrical installation,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0916,PRJ184,Drainage,Shakti Projects Ltd,2368000,65,75,Roadside drainage construction and repair,True,Amravati,2023,0,SYNTHETIC_DEMO
+BID0917,PRJ184,Drainage,RuralReach Projects Pvt Ltd,2648000,99,81,Roadside drainage construction and repair,True,Amravati,2024,1,SYNTHETIC_DEMO
+BID0918,PRJ184,Drainage,Nirman Associates,2532000,83,71,Roadside drainage construction and repair,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0919,PRJ184,Drainage,Reliable Civil Works,2294000,70,77,Roadside drainage construction and repair,True,Amravati,2026,0,SYNTHETIC_DEMO
+BID0920,PRJ184,Drainage,GreenField Engineering Ltd,2152000,69,50,Roadside drainage construction and repair,True,Amravati,2025,0,SYNTHETIC_DEMO
+BID0921,PRJ185,Drainage,RuralReach Projects Ltd,2659000,105,89,Roadside drainage construction and repair,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0922,PRJ185,Drainage,Pioneer Civil Pvt Ltd,2582000,92,84,Roadside drainage construction and repair,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0923,PRJ185,Drainage,UrbanEdge Contractors Services,2556000,87,63,Roadside drainage construction and repair,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0924,PRJ185,Drainage,Reliable Civil Works Services,3044000,101,70,Roadside drainage construction and repair,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0925,PRJ185,Drainage,ClearWater Systems Pvt Ltd,2539000,109,73,Roadside drainage construction and repair,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0926,PRJ186,Street Lighting,PublicWorks Solutions Ltd,599000,77,80,Solar street lighting for public roads,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0927,PRJ186,Street Lighting,PublicWorks Solutions Ltd,574000,83,78,Solar street lighting for public roads,True,Kolhapur,2025,0,SYNTHETIC_DEMO
+BID0928,PRJ186,Street Lighting,Pioneer Civil Pvt Ltd,822000,77,87,Solar street lighting for public roads,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0929,PRJ186,Street Lighting,Aarav Infra Pvt Ltd,750000,85,81,Solar street lighting for public roads,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0930,PRJ186,Street Lighting,RuralReach Projects Services,705000,94,84,Solar street lighting for public roads,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0931,PRJ187,Water Supply,Reliable Civil Works Ltd,2697000,76,90,Community water pipeline with storage tank and valves,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0932,PRJ187,Water Supply,SilverOak Infrastructure Services,2552000,50,77,Community water pipeline with storage tank and valves,True,Kolhapur,2023,0,SYNTHETIC_DEMO
+BID0933,PRJ187,Water Supply,MetroBuild Services Ltd,2248000,63,63,Community water pipeline with storage tank and valves,True,Kolhapur,2026,0,SYNTHETIC_DEMO
+BID0934,PRJ187,Water Supply,Sahyadri Contractors,2349000,58,70,Community water pipeline with storage tank and valves,True,Kolhapur,2024,0,SYNTHETIC_DEMO
+BID0935,PRJ187,Water Supply,Sahyadri Contractors,2349000,58,70,Community water pipeline with storage tank and valves,True,Kolhapur,2023,1,SYNTHETIC_DEMO
+BID0936,PRJ188,Drainage,Reliable Civil Works Services,1783000,162,72,Roadside drainage construction and repair,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0937,PRJ188,Drainage,JanSeva Projects Ltd,2464000,123,92,Roadside drainage construction and repair,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0938,PRJ188,Drainage,SilverOak Infrastructure Pvt Ltd,2972000,146,86,Roadside drainage construction and repair,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0939,PRJ188,Drainage,Maharashtra BuildCo Pvt Ltd,2506000,120,71,Roadside drainage construction and repair,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0940,PRJ188,Drainage,UrbanEdge Contractors,2494000,136,73,Roadside drainage construction and repair,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0941,PRJ189,Community Hall,Pioneer Civil Pvt Ltd,2441000,185,79,Multipurpose public hall with basic sanitation facilities,True,Wardha,2024,0,SYNTHETIC_DEMO
+BID0942,PRJ189,Community Hall,Sahyadri Contractors Services,3020000,175,65,Multipurpose public hall with basic sanitation facilities,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0943,PRJ189,Community Hall,AquaLine Works,2719000,185,64,Multipurpose public hall with basic sanitation facilities,True,Wardha,2023,0,SYNTHETIC_DEMO
+BID0944,PRJ189,Community Hall,Evergreen Engineering Pvt Ltd,3557000,125,72,Multipurpose public hall with basic sanitation facilities,True,Wardha,2025,0,SYNTHETIC_DEMO
+BID0945,PRJ189,Community Hall,Pioneer Civil,3013000,194,66,Multipurpose public hall with basic sanitation facilities,True,Wardha,2026,0,SYNTHETIC_DEMO
+BID0946,PRJ190,School Renovation,Shakti Projects,1959000,76,73,School building roof repair and classroom improvements,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0947,PRJ190,School Renovation,GreenField Engineering Pvt Ltd,1837000,74,81,School building roof repair and classroom improvements,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0948,PRJ190,School Renovation,CivicBuild Ltd,2113000,87,75,School building roof repair and classroom improvements,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0949,PRJ190,School Renovation,Western Infra Services,1707000,76,87,School building roof repair and classroom improvements,True,Pune,2026,0,SYNTHETIC_DEMO
+BID0950,PRJ190,School Renovation,BlueRiver Projects Pvt Ltd,1622000,80,76,School building roof repair and classroom improvements,True,Pune,2025,0,SYNTHETIC_DEMO
+BID0951,PRJ191,School Renovation,MetroBuild Services Services,1290000,79,70,School toilet block renovation and water connection,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0952,PRJ191,School Renovation,AquaLine Works Services,1735000,93,91,School toilet block renovation and water connection,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0953,PRJ191,School Renovation,GreenField Engineering Ltd,1756000,103,79,School toilet block renovation and water connection,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0954,PRJ191,School Renovation,Unity Infrastructure Pvt Ltd,1599000,101,72,School toilet block renovation and water connection,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0955,PRJ191,School Renovation,Omkar Construction Services,1508000,87,53,School toilet block renovation and water connection,True,Jalgaon,2024,0,SYNTHETIC_DEMO
+BID0956,PRJ192,Street Lighting,Shakti Projects Pvt Ltd,1116000,63,92,Solar street lighting for public roads,True,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0957,PRJ192,Street Lighting,BrightPath Engineering Pvt Ltd,447000,61,74,Solar street lighting for public roads,False,Jalgaon,2023,1,SYNTHETIC_DEMO
+BID0958,PRJ192,Street Lighting,Omkar Construction Pvt Ltd,1221000,56,65,Solar street lighting for public roads,True,Jalgaon,2023,0,SYNTHETIC_DEMO
+BID0959,PRJ192,Street Lighting,BrightPath Engineering Services,1159000,88,74,Solar street lighting for public roads,True,Jalgaon,2025,0,SYNTHETIC_DEMO
+BID0960,PRJ192,Street Lighting,Maharashtra BuildCo,859000,90,91,Solar street lighting for public roads,False,Jalgaon,2026,0,SYNTHETIC_DEMO
+BID0961,PRJ193,Health Centre Renovation,Evergreen Engineering Pvt Ltd,3089000,69,59,Primary health centre repair and sanitation upgrade,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0962,PRJ193,Health Centre Renovation,Shakti Projects Services,2858000,80,93,Primary health centre repair and sanitation upgrade,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0963,PRJ193,Health Centre Renovation,Nirman Associates Pvt Ltd,2925000,82,73,Primary health centre repair and sanitation upgrade,True,Thane,2024,0,SYNTHETIC_DEMO
+BID0964,PRJ193,Health Centre Renovation,PublicWorks Solutions Pvt Ltd,3460000,71,69,Primary health centre repair and sanitation upgrade,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0965,PRJ193,Health Centre Renovation,Reliable Civil Works Pvt Ltd,3270000,61,57,Primary health centre repair and sanitation upgrade,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0966,PRJ194,Drainage,Western Infra Pvt Ltd,1761000,42,75,Covered stormwater drain with concrete lining,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0967,PRJ194,Drainage,Pioneer Civil Pvt Ltd,1860000,55,74,Covered stormwater drain with concrete lining,True,Thane,2025,0,SYNTHETIC_DEMO
+BID0968,PRJ194,Drainage,Prime Works,1489000,25,68,Covered stormwater drain with concrete lining,True,Thane,2026,1,SYNTHETIC_DEMO
+BID0969,PRJ194,Drainage,Sahyadri Contractors,1319000,62,85,Covered stormwater drain with concrete lining,False,Thane,2026,0,SYNTHETIC_DEMO
+BID0970,PRJ194,Drainage,Shakti Projects Services,1748000,56,86,Covered stormwater drain with concrete lining,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0971,PRJ195,Drainage,ClearWater Systems Services,3498000,81,91,Covered stormwater drain with concrete lining,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0972,PRJ195,Drainage,Prime Works Ltd,2926000,79,84,Covered stormwater drain with concrete lining,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0973,PRJ195,Drainage,BlueRiver Projects Ltd,2881000,70,69,Covered stormwater drain with concrete lining,False,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0974,PRJ195,Drainage,SilverOak Infrastructure Ltd,2821000,82,57,Covered stormwater drain with concrete lining,True,Nagpur,2025,0,SYNTHETIC_DEMO
+BID0975,PRJ195,Drainage,Nirman Associates Ltd,2548000,95,68,Covered stormwater drain with concrete lining,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0976,PRJ196,Community Hall,Pioneer Civil Services,2853000,113,63,Renovation of existing community hall and roof repair,False,Thane,2024,0,SYNTHETIC_DEMO
+BID0977,PRJ196,Community Hall,Maharashtra BuildCo,2578000,100,88,Renovation of existing community hall and roof repair,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0978,PRJ196,Community Hall,PublicWorks Solutions,2669000,127,82,Renovation of existing community hall and roof repair,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0979,PRJ196,Community Hall,Omkar Construction Ltd,3498000,92,88,Renovation of existing community hall and roof repair,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0980,PRJ196,Community Hall,Western Infra,3143000,99,86,Renovation of existing community hall and roof repair,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0981,PRJ197,Community Hall,Maharashtra BuildCo Pvt Ltd,4448000,133,71,Multipurpose public hall with basic sanitation facilities,True,Nashik,2024,0,SYNTHETIC_DEMO
+BID0982,PRJ197,Community Hall,UrbanEdge Contractors,4403000,127,87,Multipurpose public hall with basic sanitation facilities,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0983,PRJ197,Community Hall,Prime Works Pvt Ltd,4016000,138,83,Multipurpose public hall with basic sanitation facilities,True,Nashik,2025,0,SYNTHETIC_DEMO
+BID0984,PRJ197,Community Hall,Aarav Infra Ltd,4984000,114,59,Multipurpose public hall with basic sanitation facilities,True,Nashik,2026,0,SYNTHETIC_DEMO
+BID0985,PRJ197,Community Hall,Sahyadri Contractors,4870000,129,86,Multipurpose public hall with basic sanitation facilities,True,Nashik,2023,0,SYNTHETIC_DEMO
+BID0986,PRJ198,School Renovation,Reliable Civil Works,1998000,138,73,School toilet block renovation and water connection,True,Thane,2025,1,SYNTHETIC_DEMO
+BID0987,PRJ198,School Renovation,SilverOak Infrastructure Pvt Ltd,2449000,174,62,School toilet block renovation and water connection,True,Thane,2025,1,SYNTHETIC_DEMO
+BID0988,PRJ198,School Renovation,CivicBuild,2248000,67,76,School toilet block renovation and water connection,True,Thane,2023,0,SYNTHETIC_DEMO
+BID0989,PRJ198,School Renovation,BrightPath Engineering Ltd,2616000,77,67,School toilet block renovation and water connection,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0990,PRJ198,School Renovation,Prime Works,2346000,71,69,School toilet block renovation and water connection,True,Thane,2026,0,SYNTHETIC_DEMO
+BID0991,PRJ199,Community Hall,Western Infra Services,3079000,105,89,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2024,0,SYNTHETIC_DEMO
+BID0992,PRJ199,Community Hall,Sahyadri Contractors,2811000,85,64,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0993,PRJ199,Community Hall,Omkar Construction Services,3035000,95,73,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0994,PRJ199,Community Hall,Prime Works Services,2891000,117,70,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0995,PRJ199,Community Hall,AquaLine Works Services,2916000,114,70,Multipurpose public hall with basic sanitation facilities,True,Nagpur,2026,0,SYNTHETIC_DEMO
+BID0996,PRJ200,Street Lighting,Evergreen Engineering Pvt Ltd,1148000,62,79,Replacement of streetlight fixtures and wiring,True,Satara,2023,0,SYNTHETIC_DEMO
+BID0997,PRJ200,Street Lighting,Shakti Projects Services,1098000,45,77,Replacement of streetlight fixtures and wiring,True,Satara,2026,0,SYNTHETIC_DEMO
+BID0998,PRJ200,Street Lighting,Shakti Projects Pvt Ltd,1364000,58,68,Replacement of streetlight fixtures and wiring,True,Satara,2025,0,SYNTHETIC_DEMO
+BID0999,PRJ200,Street Lighting,Unity Infrastructure Services,1142000,28,87,Replacement of streetlight fixtures and wiring,True,Satara,2023,1,SYNTHETIC_DEMO
+BID1000,PRJ200,Street Lighting,ClearWater Systems,945000,66,81,Replacement of streetlight fixtures and wiring,True,Satara,2026,0,SYNTHETIC_DEMO

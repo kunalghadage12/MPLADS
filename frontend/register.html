@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Registration | MPLADS AI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">MPLADS <span>AI</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="register-section">
+
+        <div class="register-container">
+
+            <h2>Company Registration</h2>
+            <p class="register-subtitle">
+                Register your company to participate in MPLADS projects.
+            </p>
+
+            <form id="registerForm" action="/register" method="POST">
+
+                <label for="companyName">Company Name</label>
+                <input type="text" id="companyName" name="companyName"
+                    placeholder="Enter company name" required>
+
+                <label for="ownerName">Owner / Authorized Person</label>
+                <input type="text" id="ownerName" name="ownerName"
+                    placeholder="Enter full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter email address" required>
+
+                <label for="phone">Contact Number</label>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="Enter contact number"
+                    pattern="[0-9]{10}" maxlength="10" required>
+
+                <label for="registrationNo">Company Registration Number</label>
+                <input type="text" id="registrationNo" name="registrationNo"
+                    placeholder="Enter registration number" required>
+
+                <label for="address">Company Address</label>
+                <textarea id="address" 	name="address"
+                    placeholder="Enter complete company address"
+                    rows="3" required></textarea>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                    placeholder="Create password" minlength="8" required>
+
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" 	name="confirmPassword"
+                    placeholder="Confirm password" minlength="8" required>
+
+                <button type="submit">Submit Registration</button>
+
+            </form>
+
+            <p class="login-link">
+                Already registered?
+                <a href="login.html">Login here</a>
+            </p>
+
+            <p class="approval-note">
+                Note: Your account will require Admin approval
+                before you can access project opportunities.
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 MPLADS AI System | AI-Assisted Project Monitoring</p>
+    </footer>
+
+</body>
+</html>

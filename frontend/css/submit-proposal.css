@@ -1,0 +1,280 @@
+
+/* ============================= */
+/* PROPOSAL SUBMISSION PAGE */
+/* ============================= */
+
+.proposal-container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Page Heading */
+
+.proposal-heading {
+    margin-bottom: 30px;
+}
+
+.proposal-heading h1 {
+    color: #1e293b;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.proposal-heading p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Selected Project */
+
+.selected-project {
+    background: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.selected-project h2 {
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+#projectDetails p {
+    color: #475569;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+/* Proposal Form Section */
+
+.proposal-form-section {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.proposal-form-section h2 {
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+/* Form Groups */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #334155;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    transition: border 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #2563eb;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* Form Actions */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.cancel-btn,
+.submit-btn {
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+}
+
+.cancel-btn {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.cancel-btn:hover {
+    background: #cbd5e1;
+}
+
+.submit-btn {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.submit-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .proposal-container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .proposal-form-section {
+        padding: 20px;
+    }
+
+    .proposal-heading h1 {
+        font-size: 23px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .cancel-btn,
+    .submit-btn {
+        text-align: center;
+    }
+
+}
+
+/* ---------------- PROPOSAL POPUP ---------------- */
+
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 20px;
+    box-sizing: border-box;
+    animation: popupFade 0.3s ease;
+}
+
+.popup-box {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 30px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    animation: popupSlide 0.3s ease;
+}
+
+.popup-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.popup-box.success .popup-icon {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.popup-box.error .popup-icon {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.popup-box h2 {
+    font-size: 22px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.popup-box p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.popup-button {
+    width: 100%;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.popup-button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.popup-box.error .popup-button {
+    background: #dc2626;
+}
+
+.popup-box.error .popup-button:hover {
+    background: #b91c1c;
+}
+
+
+/* Popup animations */
+
+@keyframes popupFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes popupSlide {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

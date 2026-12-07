@@ -1,0 +1,98 @@
+
+.success-section {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #eaf4ff;
+}
+
+.success-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 45px 35px;
+    text-align: center;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: #16a34a;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.success-card h1 {
+    color: #12345a;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.success-message {
+    color: #64748b;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.approval-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: 25px 0;
+    padding: 12px 18px;
+    border-radius: 25px;
+    background: #fff7ed;
+    color: #c2410c;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #f59e0b;
+    border-radius: 50%;
+}
+
+.info-message {
+    padding: 16px;
+    background: #f1f5f9;
+    border-radius: 8px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.login-button {
+    display: block;
+    padding: 13px;
+    background: #1769aa;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.login-button:hover {
+    background: #12345a;
+}
+
+.home-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #1769aa;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}

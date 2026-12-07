@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Proposal Review | MPLADS AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin-proposals.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">MPLADS AI</div>
+
+            <div class="nav-links">
+                <a href="/admin-dashboard">Dashboard</a>
+                <a href="/admin-projects">Projects</a>
+                <a href="/admin-proposals">Proposals</a>
+                <a href="/logout">Logout</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main class="proposals-container">
+
+        <!-- Page Heading -->
+
+        <section class="proposals-header">
+
+            <h1>Proposal Review</h1>
+
+            <p>
+                Review company proposals, compare offers and examine
+                AI-generated risk analysis before making decisions.
+            </p>
+
+        </section>
+
+
+        <!-- Proposal Statistics -->
+
+        <section class="proposal-stats">
+
+            <div class="proposal-stat-card">
+                <h3>Total Proposals</h3>
+                <p id="totalProposals">0</p>
+            </div>
+
+            <div class="proposal-stat-card">
+                <h3>Pending Review</h3>
+                <p id="pendingProposals">0</p>
+            </div>
+
+            <div class="proposal-stat-card">
+                <h3>Approved</h3>
+                <p id="approvedProposals">0</p>
+            </div>
+
+            <div class="proposal-stat-card">
+                <h3>Rejected</h3>
+                <p id="rejectedProposals">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Proposals List -->
+
+        <section class="proposals-list-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Submitted Proposals</h2>
+
+                    <p>
+                        Compare proposals submitted by companies
+                        for published development projects.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div id="proposalsList">
+
+                <div class="loading-message">
+                    Loading proposals...
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/admin-proposals.js"></script>
+
+</body>
+
+</html>

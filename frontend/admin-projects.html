@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Projects | MPLADS AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin-projects.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">MPLADS AI</div>
+
+        <nav>
+            <a href="/admin-dashboard">Dashboard</a>
+            <a href="/admin-projects" class="active">Projects</a>
+            <a href="/logout">Logout</a>
+        </nav>
+
+    </header>
+
+    <main class="projects-container">
+
+        <section class="create-project-section">
+
+            <h1>Create New Project</h1>
+
+            <p>Publish a development project for approved companies.</p>
+
+            <form id="projectForm"
+                  action="/admin-projects/create"
+                  method="POST">
+
+                <div class="form-group">
+                    <label for="projectTitle">Project Title</label>
+                    <input type="text"
+                           id="projectTitle"
+                           name="projectTitle"
+                           placeholder="Enter project title"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Project Description</label>
+                    <textarea id="description"
+                              name="description"
+                              placeholder="Describe the project"
+                              required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Project Location</label>
+                    <input type="text"
+                           id="location"
+                           name="location"
+                           placeholder="Enter project location"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="projectCategory">Project Category</label>
+
+                    <select id="projectCategory"
+                            name="projectCategory"
+                            required>
+
+                        <option value="">Select project category</option>
+                        <option value="Street Lighting">Street Lighting</option>
+                        <option value="Water Supply">Water Supply</option>
+                        <option value="School Renovation">School Renovation</option>
+                        <option value="Road Construction">Road Construction</option>
+                        <option value="Community Hall">Community Hall</option>
+                        <option value="Health Centre Renovation">Health Centre Renovation</option>
+                        <option value="Drainage">Drainage</option>
+
+                    </select>
+
+                    <small>
+                  
+                    </small>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="budget">Estimated Budget (₹)</label>
+                        <input type="number"
+                               id="budget"
+                               name="budget"
+                               min="1"
+                               placeholder="Enter budget"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="duration">Duration (Days)</label>
+                        <input type="number"
+                               id="duration"
+                               name="duration"
+                               min="1"
+                               placeholder="Enter duration"
+                               required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="requirements">Technical Requirements</label>
+                    <textarea id="requirements"
+                              name="requirements"
+                              placeholder="Enter project requirements"></textarea>
+                </div>
+
+                <button type="submit" class="create-project-btn">
+                    Create Project
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="project-list-section">
+
+            <div class="project-list-heading">
+                <div>
+                    <h2>Created Projects</h2>
+                    <p>View all projects published by the authority.</p>
+                </div>
+
+                <span id="projectCount">Loading...</span>
+            </div>
+
+            <div id="projectsList" class="projects-list">
+
+                <p class="loading-message">Loading projects...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/admin-projects.js"></script>
+
+</body>
+</html>
